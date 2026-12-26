@@ -3097,7 +3097,7 @@ window.IMPACT = (function () {
 
     const summaryLines = list.map(item => {
       const cust = item.custom ? ` · ${item.custom}` : '';
-      return `<li><span>${item.name} (${item.code}) · ${item.size}${cust}</span><strong class="tabular" style="color: var(--ink);">Qty ${item.qty}</strong></li>`;
+      const pRef = PRODUCTS.find(p => p.id === item.id); const vSz = (pRef ? (pRef.sizes.find(s => s.label === item.size) || pRef.sizes[0]).label : item.size); return `<li><span>${item.name} (${item.code}) · ${vSz}${cust}</span><strong class="tabular" style="color: var(--ink);">Qty ${item.qty}</strong></li>`;
     }).join('');
 
     const estLine = hasPriced
