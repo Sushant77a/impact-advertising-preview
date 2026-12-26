@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
   <style>
 /* ==========================================================================
-   Impact Advertising Agency — Shared Design System
+   Impact Advertising Agency — Shared Design System v3
    Obsidian Studio & Burnished Gold Atelier (Playfair Display + Outfit)
    ========================================================================== */
 :root {
@@ -24,7 +24,7 @@
 
   --ink: #12151C;
   --ink-muted: #586070;
-  --ink-light: rgba(255, 255, 255, 0.76);
+  --ink-light: rgba(255, 255, 255, 0.78);
 
   --gold: #C8923A;
   --gold-bright: #E5B863;
@@ -36,7 +36,7 @@
 
   --border-light: rgba(18, 21, 28, 0.08);
   --border-strong: rgba(18, 21, 28, 0.16);
-  --border-dark: rgba(255, 255, 255, 0.12);
+  --border-dark: rgba(255, 255, 255, 0.13);
 
   --shadow-sm: 0 2px 10px rgba(13, 15, 18, 0.05);
   --shadow-md: 0 12px 32px -8px rgba(13, 15, 18, 0.1);
@@ -66,6 +66,7 @@ html {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
 }
 
 body {
@@ -73,7 +74,7 @@ body {
   background-color: var(--bg-gallery);
   color: var(--ink);
   line-height: 1.6;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 img {
@@ -120,28 +121,28 @@ h1, h2, h3 {
   font-family: var(--font-display);
   font-weight: 600;
   letter-spacing: -0.02em;
-  line-height: 1.1;
+  line-height: 1.12;
   color: var(--ink);
 }
 
 h1 {
-  font-size: clamp(2.55rem, 5vw, 4.4rem);
+  font-size: clamp(2.35rem, 5vw, 4.35rem);
 }
 
 h2 {
-  font-size: clamp(1.95rem, 3.3vw, 2.9rem);
+  font-size: clamp(1.85rem, 3.3vw, 2.85rem);
 }
 
 h3 {
-  font-size: clamp(1.2rem, 1.8vw, 1.5rem);
-  line-height: 1.24;
+  font-size: clamp(1.18rem, 1.8vw, 1.48rem);
+  line-height: 1.25;
 }
 
 .lead {
-  font-size: 1.06rem;
+  font-size: 1.05rem;
   color: var(--ink-muted);
   max-width: 58ch;
-  margin-top: 0.85rem;
+  margin-top: 0.8rem;
   line-height: 1.65;
 }
 
@@ -161,7 +162,7 @@ h3 {
   letter-spacing: -0.005em;
   white-space: nowrap;
   overflow: hidden;
-  transition: transform 0.22s var(--ease), box-shadow 0.25s var(--ease), background 0.25s var(--ease), border-color 0.25s var(--ease), color 0.2s var(--ease);
+  transition: transform 0.2s var(--ease), box-shadow 0.25s var(--ease), background 0.25s var(--ease), border-color 0.25s var(--ease), color 0.2s var(--ease);
 }
 
 .btn svg {
@@ -169,10 +170,6 @@ h3 {
   height: 17px;
   flex-shrink: 0;
   transition: transform 0.25s var(--ease);
-}
-
-.btn:hover svg.icon-shift {
-  transform: translateX(3px);
 }
 
 .btn:active {
@@ -194,39 +191,18 @@ h3 {
   transition: transform 0.6s var(--ease);
 }
 
-.btn-gold:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 14px 32px -6px rgba(200, 146, 58, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.5);
-}
-
-.btn-gold:hover::before {
-  transform: translateX(120%);
-}
-
 .btn-dark {
   background: linear-gradient(180deg, #212630 0%, #11141B 100%);
   color: #FFFFFF;
   box-shadow: 0 8px 20px -6px rgba(13, 15, 18, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.14);
 }
 
-.btn-dark:hover {
-  transform: translateY(-2px);
-  background: linear-gradient(180deg, #2A303D 0%, #151922 100%);
-  box-shadow: 0 12px 26px -6px rgba(13, 15, 18, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.2);
-}
-
 .btn-glass {
-  background: rgba(255, 255, 255, 0.09);
+  background: rgba(255, 255, 255, 0.1);
   color: #FFFFFF;
-  border: 1px solid rgba(255, 255, 255, 0.24);
+  border: 1px solid rgba(255, 255, 255, 0.25);
   backdrop-filter: blur(12px);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
-}
-
-.btn-glass:hover {
-  transform: translateY(-2px);
-  background: rgba(255, 255, 255, 0.17);
-  border-color: rgba(255, 255, 255, 0.42);
 }
 
 .btn-surface {
@@ -236,26 +212,10 @@ h3 {
   box-shadow: var(--shadow-sm);
 }
 
-.btn-surface:hover {
-  transform: translateY(-2px);
-  border-color: var(--ink);
-  box-shadow: var(--shadow-md);
-}
-
 .btn-wa {
   background: linear-gradient(135deg, #24BA62 0%, #178B47 100%);
   color: #FFFFFF;
   box-shadow: 0 8px 22px -6px rgba(27, 154, 78, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.28);
-}
-
-.btn-wa:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 28px -6px rgba(27, 154, 78, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.35);
-}
-
-.btn-sm {
-  padding: 0.6rem 1.15rem;
-  font-size: 0.86rem;
 }
 
 .btn-remove {
@@ -265,10 +225,9 @@ h3 {
   box-shadow: var(--shadow-sm);
 }
 
-.btn-remove:hover {
-  transform: translateY(-2px);
-  background: #FEE2E2;
-  border-color: #F87171;
+.btn-sm {
+  padding: 0.58rem 1.12rem;
+  font-size: 0.86rem;
 }
 
 .btn-icon {
@@ -276,6 +235,40 @@ h3 {
   height: 40px;
   padding: 0;
   border-radius: 50%;
+  flex-shrink: 0;
+}
+
+@media (hover: hover) {
+  .btn:hover svg.icon-shift { transform: translateX(3px); }
+  .btn-gold:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 32px -6px rgba(200, 146, 58, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  }
+  .btn-gold:hover::before { transform: translateX(120%); }
+  .btn-dark:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(180deg, #2A303D 0%, #151922 100%);
+    box-shadow: 0 12px 26px -6px rgba(13, 15, 18, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  }
+  .btn-glass:hover {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, 0.18);
+    border-color: rgba(255, 255, 255, 0.44);
+  }
+  .btn-surface:hover {
+    transform: translateY(-2px);
+    border-color: var(--ink);
+    box-shadow: var(--shadow-md);
+  }
+  .btn-wa:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px -6px rgba(27, 154, 78, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  }
+  .btn-remove:hover {
+    transform: translateY(-2px);
+    background: #FEE2E2;
+    border-color: #F87171;
+  }
 }
 
 /* ==========================================================================
@@ -286,7 +279,7 @@ h3 {
   top: 0;
   z-index: 50;
   height: var(--header-h);
-  background: rgba(255, 255, 255, 0.92);
+  background: rgba(255, 255, 255, 0.93);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--border-light);
@@ -345,7 +338,7 @@ h3 {
 .nav-cluster {
   display: flex;
   align-items: center;
-  gap: 1.15rem;
+  gap: 1.1rem;
 }
 
 .nav-bar {
@@ -379,10 +372,9 @@ h3 {
   font-weight: 600;
 }
 
-/* Second Separated Bar — Flagship Offerings (Catalogue & Newspaper Ads) */
 .nav-bar-offerings {
-  background: rgba(200, 146, 58, 0.11);
-  border-color: rgba(200, 146, 58, 0.28);
+  background: rgba(200, 146, 58, 0.12);
+  border-color: rgba(200, 146, 58, 0.3);
 }
 
 .nav-bar-offerings a {
@@ -391,7 +383,7 @@ h3 {
 }
 
 .nav-bar-offerings a:hover {
-  background: rgba(255, 255, 255, 0.85);
+  background: rgba(255, 255, 255, 0.88);
 }
 
 .nav-bar-offerings a.active {
@@ -411,7 +403,7 @@ h3 {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.52rem 0.95rem;
+  padding: 0.5rem 0.95rem;
   border-radius: var(--r-pill);
   background: #FFFFFF;
   border: 1px solid var(--border-strong);
@@ -420,12 +412,6 @@ h3 {
   color: var(--ink);
   box-shadow: var(--shadow-sm);
   transition: transform 0.2s var(--ease), border-color 0.2s, box-shadow 0.2s;
-}
-
-.enquiry-pill:hover {
-  transform: translateY(-1px);
-  border-color: var(--ink);
-  box-shadow: var(--shadow-md);
 }
 
 .enquiry-badge {
@@ -440,7 +426,6 @@ h3 {
   color: var(--ink);
   font-size: 0.76rem;
   font-weight: 700;
-  transition: background 0.2s, color 0.2s;
 }
 
 .enquiry-badge.active {
@@ -458,39 +443,69 @@ h3 {
   border: 1px solid var(--border-strong);
   background: #FFFFFF;
   color: var(--ink);
+  flex-shrink: 0;
 }
+
+.mobile-toggle .icon-close { display: none; }
+.mobile-toggle[aria-expanded="true"] .icon-burger { display: none; }
+.mobile-toggle[aria-expanded="true"] .icon-close { display: block; }
 
 .mobile-menu {
   display: none;
   position: fixed;
   inset: var(--header-h) 0 0 0;
-  background: rgba(255, 255, 255, 0.98);
+  background: rgba(255, 255, 255, 0.99);
   backdrop-filter: blur(18px);
   z-index: 49;
-  padding: 1.5rem;
+  padding: 1.25rem 1.25rem 2rem;
   flex-direction: column;
-  gap: 0.35rem;
+  justify-content: space-between;
+  overflow-y: auto;
 }
 
 .mobile-menu.open {
   display: flex;
 }
 
-.mobile-menu a {
-  padding: 0.95rem 1rem;
+.mobile-nav-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.mobile-nav-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  padding: 0.5rem 0.85rem 0.2rem;
+}
+
+.mobile-menu a.m-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.85rem 0.95rem;
   border-radius: var(--r-sm);
-  font-size: 1.08rem;
+  font-size: 1.04rem;
   font-weight: 600;
   color: var(--ink);
 }
 
-.mobile-menu a:hover,
-.mobile-menu a.active {
-  background: var(--bg-soft);
+.mobile-menu a.m-link.active {
+  background: var(--gold-soft);
+  color: var(--gold-deep);
+}
+
+.mobile-quick-actions {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-light);
+  display: grid;
+  gap: 0.6rem;
 }
 
 /* ==========================================================================
-   Hero & Subpage Studio Banner
+   Hero & Balanced Subpage Studio Banner
    ========================================================================== */
 .hero {
   position: relative;
@@ -505,21 +520,70 @@ h3 {
 .page-hero {
   position: relative;
   background:
-    radial-gradient(ellipse 60% 80% at 82% 35%, rgba(214, 162, 72, 0.18) 0%, transparent 65%),
+    radial-gradient(ellipse 60% 80% at 82% 35%, rgba(214, 162, 72, 0.2) 0%, transparent 65%),
     linear-gradient(180deg, #0D0F12 0%, #141923 100%);
   color: #FFFFFF;
-  padding-block: clamp(3rem, 5.5vw, 4.75rem);
+  padding-block: clamp(2.75rem, 5vw, 4.4rem);
+}
+
+.page-hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: clamp(1.75rem, 4vw, 3.5rem);
+  align-items: center;
 }
 
 .page-hero h1 {
   color: #FFFFFF;
-  font-size: clamp(2.2rem, 4.2vw, 3.6rem);
+  font-size: clamp(2.15rem, 4.2vw, 3.45rem);
   max-width: 18ch;
 }
 
 .page-hero .lead {
   color: var(--ink-light);
-  max-width: 58ch;
+  max-width: 56ch;
+}
+
+.hero-perk-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(229, 184, 99, 0.26);
+  backdrop-filter: blur(14px);
+  border-radius: var(--r-lg);
+  padding: 1.5rem 1.65rem;
+}
+
+.hero-perk-card h3 {
+  color: var(--gold-bright);
+  font-size: 1.18rem;
+  margin-bottom: 0.9rem;
+}
+
+.perk-list {
+  list-style: none;
+  display: grid;
+  gap: 0.65rem;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.perk-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.perk-check {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: rgba(229, 184, 99, 0.2);
+  color: var(--gold-bright);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  flex-shrink: 0;
 }
 
 .breadcrumb {
@@ -528,7 +592,7 @@ h3 {
   gap: 0.5rem;
   font-size: 0.84rem;
   color: rgba(255, 255, 255, 0.64);
-  margin-bottom: 1.15rem;
+  margin-bottom: 1rem;
 }
 
 .breadcrumb a:hover {
@@ -540,7 +604,7 @@ h3 {
   grid-template-columns: 1.08fr 0.92fr;
   gap: clamp(2.25rem, 4.5vw, 4.5rem);
   align-items: center;
-  padding-block: clamp(3.5rem, 6.5vw, 6rem);
+  padding-block: clamp(3.25rem, 6vw, 5.75rem);
 }
 
 .hero-location-pill {
@@ -554,7 +618,7 @@ h3 {
   font-size: 0.84rem;
   font-weight: 500;
   color: rgba(255, 255, 255, 0.88);
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.4rem;
 }
 
 .live-dot {
@@ -563,6 +627,7 @@ h3 {
   border-radius: 50%;
   background: var(--gold-bright);
   box-shadow: 0 0 0 4px rgba(229, 184, 99, 0.22);
+  flex-shrink: 0;
 }
 
 .hero h1 {
@@ -571,8 +636,8 @@ h3 {
 }
 
 .hero-desc {
-  margin-top: 1.35rem;
-  font-size: 1.12rem;
+  margin-top: 1.25rem;
+  font-size: 1.1rem;
   color: var(--ink-light);
   max-width: 48ch;
   line-height: 1.65;
@@ -582,23 +647,23 @@ h3 {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.85rem;
-  margin-top: 2.15rem;
+  gap: 0.8rem;
+  margin-top: 2rem;
 }
 
 .hero-metrics {
-  margin-top: 3rem;
+  margin-top: 2.75rem;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
-  padding-top: 1.75rem;
+  padding-top: 1.65rem;
   border-top: 1px solid var(--border-dark);
 }
 
 .metric strong {
   display: block;
   font-family: var(--font-display);
-  font-size: 1.55rem;
+  font-size: 1.5rem;
   font-weight: 600;
   color: var(--gold-bright);
   line-height: 1.15;
@@ -607,7 +672,7 @@ h3 {
 .metric span {
   display: block;
   margin-top: 0.25rem;
-  font-size: 0.83rem;
+  font-size: 0.82rem;
   color: rgba(255, 255, 255, 0.68);
 }
 
@@ -628,10 +693,6 @@ h3 {
   transition: transform 0.7s var(--ease);
 }
 
-.hero-stage:hover img {
-  transform: scale(1.03);
-}
-
 .hero-floating-card {
   position: absolute;
   left: 1.1rem;
@@ -639,9 +700,9 @@ h3 {
   bottom: 1.1rem;
   padding: 1rem 1.15rem;
   border-radius: var(--r-md);
-  background: rgba(15, 18, 24, 0.8);
+  background: rgba(15, 18, 24, 0.82);
   backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -657,17 +718,19 @@ h3 {
 
 .hero-floating-card span {
   font-size: 0.8rem;
-  color: rgba(255, 255, 255, 0.72);
+  color: rgba(255, 255, 255, 0.74);
 }
 
 /* ==========================================================================
-   Marquee Strip
+   Marquee Strip with Soft Edge Fade
    ========================================================================== */
 .trust-marquee {
   background: #FFFFFF;
   border-bottom: 1px solid var(--border-light);
-  padding-block: 1.05rem;
+  padding-block: 1rem;
   overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%);
 }
 
 .marquee-track {
@@ -705,10 +768,10 @@ h3 {
 }
 
 /* ==========================================================================
-   Sections & Layout Primitives
+   Sections & Bento Services
    ========================================================================== */
 .section {
-  padding-block: clamp(4rem, 7vw, 6.25rem);
+  padding-block: clamp(3.75rem, 6.8vw, 6rem);
 }
 
 .section-white {
@@ -722,10 +785,9 @@ h3 {
   justify-content: space-between;
   gap: 1.5rem;
   flex-wrap: wrap;
-  margin-bottom: clamp(2rem, 3.8vw, 3rem);
+  margin-bottom: clamp(1.85rem, 3.6vw, 2.85rem);
 }
 
-/* Bento Services */
 .bento-grid {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -739,15 +801,10 @@ h3 {
   min-height: 330px;
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
+  justify-content: flex-end;
   background: #14171D;
   box-shadow: var(--shadow-md);
   transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease);
-}
-
-.bento-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-lg);
 }
 
 .bento-card img {
@@ -759,15 +816,16 @@ h3 {
   transition: transform 0.65s var(--ease);
 }
 
-.bento-card:hover img {
-  transform: scale(1.05);
-}
-
 .bento-card::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(13, 15, 18, 0.16) 0%, rgba(13, 15, 18, 0.56) 46%, rgba(13, 15, 18, 0.93) 100%);
+  background: linear-gradient(180deg, rgba(13, 15, 18, 0.22) 0%, rgba(13, 15, 18, 0.68) 44%, rgba(13, 15, 18, 0.95) 100%);
+}
+
+@media (hover: hover) {
+  .bento-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+  .bento-card:hover img { transform: scale(1.05); }
 }
 
 .bento-content {
@@ -775,18 +833,18 @@ h3 {
   z-index: 2;
   padding: 1.75rem;
   color: #FFFFFF;
-  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
 }
 
 .bento-content h3 {
   color: #FFFFFF;
-  font-size: 1.55rem;
+  font-size: 1.52rem;
 }
 
 .bento-content p {
   margin-top: 0.45rem;
   font-size: 0.94rem;
-  color: rgba(255, 255, 255, 0.82);
+  color: rgba(255, 255, 255, 0.86);
   max-width: 42ch;
 }
 
@@ -795,15 +853,14 @@ h3 {
 }
 
 .bento-content .btn-glass {
-  background: rgba(255, 255, 255, 0.14);
-  border-color: rgba(255, 255, 255, 0.34);
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.38);
 }
 
 .span-7 { grid-column: span 7; }
 .span-5 { grid-column: span 5; }
 .span-6 { grid-column: span 6; }
 
-/* Newspaper Spotlight Banner */
 .media-desk {
   margin-top: 1.5rem;
   border-radius: var(--r-lg);
@@ -811,7 +868,7 @@ h3 {
     radial-gradient(ellipse 60% 90% at 90% 50%, rgba(214, 162, 72, 0.16), transparent 65%),
     linear-gradient(135deg, #10131A 0%, #191E2A 100%);
   color: #FFFFFF;
-  padding: clamp(1.85rem, 3.5vw, 3rem);
+  padding: clamp(1.75rem, 3.5vw, 2.85rem);
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
   gap: 2.25rem;
@@ -821,11 +878,11 @@ h3 {
 
 .media-desk h3 {
   color: #FFFFFF;
-  font-size: clamp(1.6rem, 2.5vw, 2.15rem);
+  font-size: clamp(1.55rem, 2.5vw, 2.1rem);
 }
 
 .media-desk p {
-  margin-top: 0.7rem;
+  margin-top: 0.65rem;
   color: var(--ink-light);
   max-width: 50ch;
 }
@@ -837,24 +894,24 @@ h3 {
 }
 
 .paper-tag {
-  padding: 0.46rem 0.85rem;
+  padding: 0.44rem 0.85rem;
   border-radius: var(--r-pill);
-  background: rgba(255, 255, 255, 0.07);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
   font-size: 0.83rem;
   color: rgba(255, 255, 255, 0.92);
 }
 
 /* ==========================================================================
-   Catalogue Controls & Product Cards
+   Catalogue Controls & Product Cards + Quick-View Modal
    ========================================================================== */
 .catalogue-toolbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.9rem;
   flex-wrap: wrap;
-  margin-bottom: 2rem;
+  margin-bottom: 1.75rem;
   padding: 1.1rem 1.25rem;
   background: #FFFFFF;
   border-radius: var(--r-md);
@@ -864,8 +921,8 @@ h3 {
 
 .search-box {
   position: relative;
-  flex: 1 1 260px;
-  max-width: 380px;
+  flex: 1 1 250px;
+  max-width: 360px;
 }
 
 .search-box svg {
@@ -881,7 +938,7 @@ h3 {
 
 .search-box input {
   width: 100%;
-  padding: 0.68rem 1rem 0.68rem 2.65rem;
+  padding: 0.68rem 1rem 0.68rem 2.6rem;
   border-radius: var(--r-pill);
   border: 1px solid var(--border-strong);
   background: var(--bg-gallery);
@@ -906,17 +963,15 @@ h3 {
 }
 
 .seg-btn {
-  padding: 0.48rem 1rem;
+  padding: 0.48rem 0.95rem;
   border-radius: var(--r-pill);
-  font-size: 0.86rem;
+  font-size: 0.85rem;
   font-weight: 600;
   color: var(--ink-muted);
   transition: all 0.2s var(--ease);
 }
 
-.seg-btn:hover {
-  color: var(--ink);
-}
+.seg-btn:hover { color: var(--ink); }
 
 .seg-btn.active {
   background: var(--ink);
@@ -927,7 +982,7 @@ h3 {
 .products-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1.5rem;
+  gap: 1.4rem;
 }
 
 .product-card {
@@ -941,77 +996,104 @@ h3 {
   transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease), border-color 0.3s;
 }
 
-.product-card:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--shadow-lg);
-  border-color: rgba(200, 146, 58, 0.38);
+@media (hover: hover) {
+  .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+    border-color: rgba(200, 146, 58, 0.38);
+  }
+  .product-card:hover .product-stage img {
+    transform: scale(1.06);
+  }
+  .product-card:hover .quick-view-hint {
+    opacity: 1;
+  }
 }
 
 .product-stage {
   position: relative;
-  aspect-ratio: 1 / 1;
+  height: 230px;
   background: #FFFFFF;
   border-bottom: 1px solid var(--border-light);
-  padding: 1.4rem;
+  padding: 1.25rem;
   display: flex;
   align-items: center;
   justify-content: center;
+  cursor: pointer;
 }
 
 .product-stage img {
-  max-height: 100%;
+  max-height: 185px;
   max-width: 100%;
+  width: auto;
+  height: auto;
   object-fit: contain;
   transition: transform 0.45s var(--ease);
 }
 
-.product-card:hover .product-stage img {
-  transform: scale(1.06);
-}
-
 .sku-pill {
   position: absolute;
-  top: 0.85rem;
-  left: 0.85rem;
-  padding: 0.25rem 0.65rem;
+  top: 0.8rem;
+  left: 0.8rem;
+  padding: 0.24rem 0.62rem;
   border-radius: var(--r-pill);
   background: var(--bg-gallery);
   border: 1px solid var(--border-light);
-  font-size: 0.74rem;
+  font-size: 0.73rem;
   font-weight: 600;
   color: var(--ink-muted);
 }
 
+.quick-view-hint {
+  position: absolute;
+  top: 0.8rem;
+  right: 0.8rem;
+  padding: 0.24rem 0.62rem;
+  border-radius: var(--r-pill);
+  background: rgba(18, 21, 28, 0.82);
+  color: #FFFFFF;
+  font-size: 0.72rem;
+  font-weight: 600;
+  opacity: 0;
+  transition: opacity 0.2s var(--ease);
+}
+
 .product-info {
-  padding: 1.25rem;
+  padding: 1.2rem;
   display: flex;
   flex-direction: column;
   flex: 1;
 }
 
 .product-type {
-  font-size: 0.78rem;
+  font-size: 0.77rem;
   font-weight: 500;
   color: var(--ink-muted);
 }
 
 .product-name {
   font-family: var(--font-display);
-  font-size: 1.18rem;
+  font-size: 1.16rem;
   font-weight: 600;
   color: var(--ink);
   margin-top: 0.15rem;
+  cursor: pointer;
+}
+
+.product-name:hover {
+  color: var(--gold-deep);
 }
 
 .size-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.4rem;
-  margin-top: 0.9rem;
+  gap: 0.38rem;
+  margin-top: 0.85rem;
 }
 
 .size-chip {
-  padding: 0.3rem 0.7rem;
+  padding: 0.32rem 0.72rem;
+  min-height: 32px;
   border-radius: var(--r-pill);
   border: 1px solid var(--border-strong);
   font-size: 0.78rem;
@@ -1021,11 +1103,6 @@ h3 {
   transition: all 0.18s var(--ease);
 }
 
-.size-chip:hover {
-  border-color: var(--ink);
-  color: var(--ink);
-}
-
 .size-chip.active {
   background: var(--gold-soft);
   border-color: var(--gold);
@@ -1033,7 +1110,7 @@ h3 {
 }
 
 .price-line {
-  margin-top: 0.9rem;
+  margin-top: 0.85rem;
   font-size: 0.86rem;
   color: var(--ink-muted);
 }
@@ -1046,23 +1123,89 @@ h3 {
 
 .card-actions {
   margin-top: auto;
-  padding-top: 1.1rem;
+  padding-top: 1rem;
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.45rem;
 }
 
 .card-actions .btn-dark {
   flex: 1;
 }
 
+/* Quick-View Product Modal */
+.qv-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 82;
+  background: rgba(13, 15, 18, 0.72);
+  backdrop-filter: blur(6px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.qv-modal.open {
+  display: flex;
+}
+
+.qv-dialog {
+  background: #FFFFFF;
+  border-radius: var(--r-lg);
+  max-width: 780px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: var(--shadow-lg);
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  position: relative;
+}
+
+.qv-media {
+  background: #FFFFFF;
+  border-right: 1px solid var(--border-light);
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 280px;
+}
+
+.qv-media img {
+  max-height: 290px;
+  object-fit: contain;
+}
+
+.qv-body {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.qv-close {
+  position: absolute;
+  top: 0.9rem;
+  right: 0.9rem;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--bg-soft);
+  border: 1px solid var(--border-light);
+  font-size: 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
 /* ==========================================================================
-   Interactive Newspaper Directory Cards (newspaper-advertising.html)
+   Interactive Newspaper Directory Cards & Floating Selection Bar
    ========================================================================== */
 .papers-directory-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1rem;
+  gap: 0.95rem;
 }
 
 .paper-card {
@@ -1070,7 +1213,7 @@ h3 {
   background: #FFFFFF;
   border: 1.5px solid var(--border-light);
   border-radius: var(--r-md);
-  padding: 1.15rem 1.25rem;
+  padding: 1.05rem 1.15rem;
   box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
@@ -1078,10 +1221,12 @@ h3 {
   transition: transform 0.2s var(--ease), border-color 0.2s, box-shadow 0.2s, background 0.2s;
 }
 
-.paper-card:hover {
-  transform: translateY(-2px);
-  border-color: var(--ink);
-  box-shadow: var(--shadow-md);
+@media (hover: hover) {
+  .paper-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--ink);
+    box-shadow: var(--shadow-md);
+  }
 }
 
 .paper-card.selected {
@@ -1099,27 +1244,58 @@ h3 {
 
 .paper-card strong {
   font-family: var(--font-display);
-  font-size: 1.08rem;
+  font-size: 1.04rem;
   color: var(--ink);
 }
 
+.paper-check-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.paper-check {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border-strong);
+  background: #FFFFFF;
+  color: var(--ink-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  font-weight: 700;
+  transition: all 0.18s var(--ease);
+}
+
+.paper-card.selected .paper-check {
+  background: linear-gradient(135deg, #E2B157 0%, #B87E22 100%);
+  border-color: #B87E22;
+  color: #111318;
+}
+
+.paper-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+
 .paper-lang-pill {
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   font-weight: 600;
-  padding: 0.2rem 0.55rem;
+  padding: 0.15rem 0.5rem;
   border-radius: var(--r-pill);
   background: var(--bg-soft);
   color: var(--ink-muted);
 }
 
-.paper-card.selected .paper-lang-pill {
-  background: linear-gradient(135deg, #E2B157 0%, #C48A2D 100%);
-  color: #111318;
-}
-
 .paper-card span.paper-reach {
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   color: var(--ink-muted);
+  line-height: 1.35;
 }
 
 .selected-papers-bar {
@@ -1135,14 +1311,26 @@ h3 {
   flex-wrap: wrap;
 }
 
+.selected-papers-bar.has-selection {
+  position: sticky;
+  bottom: 1rem;
+  z-index: 40;
+  box-shadow: 0 18px 40px rgba(13, 15, 18, 0.35);
+  border: 1px solid rgba(229, 184, 99, 0.38);
+}
+
 /* ==========================================================================
-   Order Estimate Workbench & Forms
+   Order Estimate Workbench & Forms (Fixed Row Spacing)
    ========================================================================== */
 .estimator-wrap,
 .contact-split {
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
   gap: clamp(1.5rem, 3vw, 2.75rem);
+  align-items: stretch;
+}
+
+.contact-split {
   align-items: start;
 }
 
@@ -1150,29 +1338,74 @@ h3 {
   background: #FFFFFF;
   border-radius: var(--r-lg);
   border: 1px solid var(--border-light);
-  padding: clamp(1.6rem, 3vw, 2.4rem);
+  padding: clamp(1.5rem, 3vw, 2.3rem);
   box-shadow: var(--shadow-md);
 }
 
-.field {
+.calc-preview-strip {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1rem;
   margin-bottom: 1.35rem;
+  border-radius: var(--r-md);
+  background: var(--bg-gallery);
+  border: 1px solid var(--border-light);
 }
 
-.field:last-of-type {
+.calc-preview-strip img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  background: #FFFFFF;
+  border-radius: var(--r-sm);
+  padding: 5px;
+  border: 1px solid var(--border-light);
+  flex-shrink: 0;
+}
+
+.calc-preview-strip strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  color: var(--ink);
+}
+
+.calc-preview-strip span {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.field {
+  margin-bottom: 1.25rem;
+}
+
+.field:last-child {
+  margin-bottom: 0;
+}
+
+.row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.row-2 .field {
   margin-bottom: 0;
 }
 
 .field label {
   display: block;
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   font-weight: 600;
   color: var(--ink);
-  margin-bottom: 0.45rem;
+  margin-bottom: 0.42rem;
 }
 
 .control {
   width: 100%;
-  padding: 0.8rem 1rem;
+  padding: 0.78rem 0.95rem;
   border-radius: var(--r-sm);
   border: 1px solid var(--border-strong);
   background: var(--bg-gallery);
@@ -1188,10 +1421,24 @@ h3 {
   box-shadow: 0 0 0 4px rgba(200, 146, 58, 0.14);
 }
 
-.row-2 {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
+.file-attach-label {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.72rem 0.95rem;
+  border-radius: var(--r-sm);
+  border: 1.5px dashed var(--border-strong);
+  background: var(--bg-gallery);
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.file-attach-label:hover {
+  border-color: var(--gold);
+  background: #FFFBF2;
+  color: var(--ink);
 }
 
 .qty-bar {
@@ -1219,7 +1466,7 @@ h3 {
   color: var(--ink);
   background: #FFFFFF;
   box-shadow: var(--shadow-sm);
-  transition: transform 0.15s, background 0.15s;
+  transition: background 0.15s, color 0.15s;
 }
 
 .stepper button:hover {
@@ -1236,9 +1483,7 @@ h3 {
   font-size: 1rem;
 }
 
-.stepper input:focus {
-  outline: none;
-}
+.stepper input:focus { outline: none; }
 
 .preset-pills {
   display: flex;
@@ -1248,6 +1493,7 @@ h3 {
 
 .preset-pill {
   padding: 0.42rem 0.78rem;
+  min-height: 36px;
   border-radius: var(--r-pill);
   border: 1px solid var(--border-strong);
   font-size: 0.82rem;
@@ -1260,7 +1506,6 @@ h3 {
 .preset-pill:hover {
   border-color: var(--ink);
   color: var(--ink);
-  transform: translateY(-1px);
 }
 
 /* Receipt Card */
@@ -1270,22 +1515,22 @@ h3 {
     radial-gradient(ellipse 70% 55% at 88% 12%, rgba(229, 184, 99, 0.18), transparent 62%),
     linear-gradient(160deg, #11141C 0%, #191E2A 100%);
   color: #FFFFFF;
-  padding: clamp(1.65rem, 3vw, 2.4rem);
+  padding: clamp(1.6rem, 3vw, 2.3rem);
   box-shadow: var(--shadow-lg);
   border: 1px solid rgba(229, 184, 99, 0.22);
+  display: flex;
+  flex-direction: column;
 }
 
 .receipt-top {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-bottom: 1.1rem;
+  padding-bottom: 1.05rem;
   border-bottom: 1px solid var(--border-dark);
 }
 
-.receipt-top h3 {
-  color: #FFFFFF;
-}
+.receipt-top h3 { color: #FFFFFF; }
 
 .receipt-tag {
   padding: 0.3rem 0.75rem;
@@ -1297,9 +1542,9 @@ h3 {
 }
 
 .receipt-lines {
-  margin-top: 1.25rem;
+  margin-top: 1.2rem;
   display: grid;
-  gap: 0.85rem;
+  gap: 0.82rem;
 }
 
 .receipt-line {
@@ -1319,8 +1564,8 @@ h3 {
 }
 
 .receipt-total {
-  margin-top: 1.3rem;
-  padding-top: 1.3rem;
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
   border-top: 1px solid var(--border-dark);
   display: flex;
   justify-content: space-between;
@@ -1328,20 +1573,18 @@ h3 {
   gap: 0.75rem;
 }
 
-.receipt-total span {
-  white-space: nowrap;
-}
+.receipt-total span { white-space: nowrap; }
 
 .receipt-total strong {
   font-family: var(--font-display);
-  font-size: 2.15rem;
+  font-size: 2.1rem;
   color: var(--gold-bright);
   line-height: 1;
 }
 
 .delivery-box {
-  margin-top: 1.35rem;
-  padding: 0.95rem 1.1rem;
+  margin-top: 1.25rem;
+  padding: 0.9rem 1.05rem;
   border-radius: var(--r-sm);
   background: rgba(255, 255, 255, 0.06);
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -1353,7 +1596,7 @@ h3 {
   height: 6px;
   border-radius: var(--r-pill);
   background: rgba(255, 255, 255, 0.12);
-  margin-top: 0.6rem;
+  margin-top: 0.55rem;
   overflow: hidden;
 }
 
@@ -1365,7 +1608,7 @@ h3 {
 }
 
 .receipt-btns {
-  margin-top: 1.5rem;
+  margin-top: 1.4rem;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 0.7rem;
@@ -1378,7 +1621,7 @@ h3 {
 }
 
 /* ==========================================================================
-   Process, Work Mosaic, Clients, Showroom
+   Process, Work Mosaic, Sector Cards, FAQ & Showroom
    ========================================================================== */
 .steps-grid {
   display: grid;
@@ -1390,15 +1633,17 @@ h3 {
   background: var(--bg-gallery);
   border: 1px solid var(--border-light);
   border-radius: var(--r-md);
-  padding: 1.6rem;
+  padding: 1.55rem;
   transition: transform 0.25s var(--ease), border-color 0.25s, background 0.25s, box-shadow 0.25s;
 }
 
-.step-card:hover {
-  transform: translateY(-4px);
-  background: #FFFFFF;
-  border-color: rgba(200, 146, 58, 0.45);
-  box-shadow: var(--shadow-md);
+@media (hover: hover) {
+  .step-card:hover {
+    transform: translateY(-4px);
+    background: #FFFFFF;
+    border-color: rgba(200, 146, 58, 0.45);
+    box-shadow: var(--shadow-md);
+  }
 }
 
 .step-badge {
@@ -1412,12 +1657,12 @@ h3 {
   color: #111318;
   font-weight: 700;
   font-size: 0.92rem;
-  margin-bottom: 1.1rem;
+  margin-bottom: 1rem;
   box-shadow: 0 6px 16px -4px rgba(200, 146, 58, 0.45);
 }
 
 .step-card p {
-  margin-top: 0.55rem;
+  margin-top: 0.5rem;
   font-size: 0.92rem;
   color: var(--ink-muted);
 }
@@ -1448,85 +1693,148 @@ h3 {
   transition: transform 0.55s var(--ease);
 }
 
-.work-tile:hover img {
-  transform: scale(1.06);
+@media (hover: hover) {
+  .work-tile:hover img { transform: scale(1.06); }
 }
 
 .work-overlay {
   position: absolute;
   inset-inline: 0.85rem;
   bottom: 0.85rem;
-  padding: 0.75rem 1rem;
+  padding: 0.72rem 0.95rem;
   border-radius: var(--r-sm);
-  background: rgba(13, 15, 18, 0.74);
+  background: rgba(13, 15, 18, 0.76);
   backdrop-filter: blur(10px);
   color: #FFFFFF;
-  font-size: 0.86rem;
+  font-size: 0.85rem;
   font-weight: 500;
   border: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .why-grid {
   display: grid;
-  grid-template-columns: 0.95fr 1.05fr;
-  gap: clamp(2rem, 4.5vw, 4.5rem);
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 4.5vw, 4rem);
   align-items: start;
 }
 
-.badge-cloud {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.55rem;
+.sector-cards-grid {
   margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem;
 }
 
-.trust-pill {
-  padding: 0.5rem 1rem;
-  border-radius: var(--r-pill);
-  background: var(--gold-soft);
-  border: 1px solid rgba(200, 146, 58, 0.3);
-  font-size: 0.86rem;
-  font-weight: 600;
+.sector-card {
+  display: block;
+  padding: 1.1rem 1.15rem;
+  border-radius: var(--r-md);
+  background: #FFFFFF;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.2s, transform 0.2s var(--ease), box-shadow 0.2s;
+}
+
+@media (hover: hover) {
+  .sector-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--gold);
+    box-shadow: var(--shadow-md);
+  }
+}
+
+.sector-card strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
   color: var(--ink);
 }
 
-.sector-chips {
-  margin-top: 1.75rem;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
-.sector-chip {
-  padding: 0.42rem 0.9rem;
-  border-radius: var(--r-pill);
-  background: var(--bg-soft);
-  font-size: 0.86rem;
+.sector-card span {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.82rem;
   color: var(--ink-muted);
-  font-weight: 500;
+  line-height: 1.4;
 }
 
 .reasons-stack {
   display: grid;
-  gap: 1rem;
+  gap: 0.95rem;
 }
 
 .reason-card {
-  padding: 1.35rem 1.5rem;
+  padding: 1.3rem 1.45rem;
   border-radius: var(--r-md);
+  background: #FFFFFF;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
+}
+
+.reason-card h3 { font-size: 1.16rem; }
+.reason-card p { margin-top: 0.35rem; font-size: 0.91rem; color: var(--ink-muted); }
+
+/* FAQ Accordion */
+.faq-list {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 860px;
+}
+
+.faq-item {
   background: var(--bg-gallery);
   border: 1px solid var(--border-light);
-  transition: transform 0.25s var(--ease), background 0.25s, box-shadow 0.25s;
+  border-radius: var(--r-md);
+  overflow: hidden;
 }
 
-.reason-card:hover {
-  transform: translateX(4px);
+.faq-item[open] {
   background: #FFFFFF;
-  box-shadow: var(--shadow-md);
+  border-color: rgba(200, 146, 58, 0.4);
+  box-shadow: var(--shadow-sm);
 }
 
-.reason-card h3 { font-size: 1.18rem; }
-.reason-card p { margin-top: 0.35rem; font-size: 0.92rem; color: var(--ink-muted); }
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 1.15rem 1.35rem;
+  font-weight: 600;
+  font-size: 0.98rem;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.faq-item summary::-webkit-details-marker { display: none; }
+
+.faq-item summary::after {
+  content: "+";
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--bg-soft);
+  color: var(--ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+  background: var(--gold-soft);
+  color: var(--gold-deep);
+}
+
+.faq-body {
+  padding: 0 1.35rem 1.2rem;
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
 
 .showroom-box {
   background: #FFFFFF;
@@ -1538,20 +1846,21 @@ h3 {
 
 .map-embed {
   width: 100%;
-  height: 290px;
+  height: 280px;
   border: 0;
   display: block;
+  background: var(--bg-soft);
 }
 
 .showroom-info {
-  padding: 1.65rem;
+  padding: 1.6rem;
 }
 
 .contact-rows {
-  margin-top: 1.1rem;
+  margin-top: 1.05rem;
   display: grid;
-  gap: 0.75rem;
-  font-size: 0.94rem;
+  gap: 0.72rem;
+  font-size: 0.93rem;
   color: var(--ink-muted);
 }
 
@@ -1565,14 +1874,14 @@ h3 {
 .site-footer {
   background: var(--bg-obsidian);
   color: rgba(255, 255, 255, 0.74);
-  padding-top: 4.5rem;
+  padding-top: 4.25rem;
 }
 
 .footer-grid {
   display: grid;
   grid-template-columns: 1.45fr 1fr 1fr 1.2fr;
   gap: 2.5rem;
-  padding-bottom: 3.25rem;
+  padding-bottom: 3rem;
   border-bottom: 1px solid var(--border-dark);
 }
 
@@ -1586,16 +1895,14 @@ h3 {
 .footer-col ul {
   list-style: none;
   display: grid;
-  gap: 0.6rem;
+  gap: 0.58rem;
   font-size: 0.9rem;
 }
 
-.footer-col a:hover {
-  color: var(--gold-bright);
-}
+.footer-col a:hover { color: var(--gold-bright); }
 
 .footer-bar {
-  padding-block: 1.5rem;
+  padding-block: 1.45rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -1606,7 +1913,7 @@ h3 {
 }
 
 /* ==========================================================================
-   Drawer, Lightbox & Toast
+   Full-Screen My Enquiry View (Compact Mobile Cards + Single Smart Bar)
    ========================================================================== */
 .backdrop {
   position: fixed;
@@ -1628,7 +1935,7 @@ h3 {
   position: fixed;
   inset: 0;
   width: 100vw;
-  height: 100vh;
+  height: 100dvh;
   background: var(--bg-gallery);
   z-index: 75;
   opacity: 0;
@@ -1646,7 +1953,7 @@ h3 {
 }
 
 .drawer-head {
-  padding: 1.25rem clamp(1.25rem, 4vw, 3rem);
+  padding: 1.05rem clamp(1rem, 4vw, 3rem);
   background: #FFFFFF;
   border-bottom: 1px solid var(--border-light);
   display: flex;
@@ -1654,79 +1961,86 @@ h3 {
   justify-content: space-between;
   gap: 1rem;
   box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
 }
 
 .drawer-list {
-  padding: clamp(1.5rem, 3vw, 2.5rem) clamp(1.25rem, 4vw, 3rem);
+  padding: clamp(1.35rem, 3vw, 2.25rem) clamp(1rem, 4vw, 3rem) 2.5rem;
   flex: 1;
   overflow-y: auto;
   width: 100%;
-  max-width: 1020px;
+  max-width: 1000px;
   margin-inline: auto;
 }
 
 .enquiry-intro {
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.35rem;
 }
 
 .enquiry-intro h2 {
-  font-size: clamp(1.75rem, 3vw, 2.4rem);
+  font-size: clamp(1.65rem, 3vw, 2.3rem);
 }
 
 .enquiry-intro p {
-  margin-top: 0.45rem;
-  font-size: 0.96rem;
+  margin-top: 0.4rem;
+  font-size: 0.94rem;
   color: var(--ink-muted);
   max-width: 62ch;
 }
 
 .drawer-item {
-  display: grid;
-  grid-template-columns: 92px 1fr;
-  gap: 1.25rem;
-  padding: 1.25rem 1.4rem;
-  margin-bottom: 1rem;
+  padding: 1.15rem 1.3rem;
+  margin-bottom: 0.95rem;
   background: #FFFFFF;
   border: 1px solid var(--border-light);
   border-radius: var(--r-md);
   box-shadow: var(--shadow-sm);
-  align-items: start;
+}
+
+.drawer-item-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
 }
 
 .drawer-item img {
-  width: 92px;
-  height: 92px;
+  width: 74px;
+  height: 74px;
   object-fit: contain;
   background: #FFFFFF;
   border-radius: var(--r-sm);
-  padding: 6px;
+  padding: 5px;
   border: 1px solid var(--border-light);
+  flex-shrink: 0;
 }
 
-.drawer-item-top {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 0.75rem;
+.drawer-item-title-wrap {
+  flex: 1;
+  min-width: 0;
 }
 
-.drawer-item-meta strong {
+.drawer-item-title-wrap strong {
   display: block;
   font-family: var(--font-display);
-  font-size: 1.15rem;
+  font-size: 1.12rem;
   color: var(--ink);
+  line-height: 1.25;
 }
 
-.drawer-item-meta .item-sub {
-  font-size: 0.82rem;
+.drawer-item-title-wrap .item-sub {
+  display: block;
+  font-size: 0.81rem;
   color: var(--ink-muted);
+  margin-top: 0.15rem;
 }
 
 .item-fields-grid {
   margin-top: 0.95rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--bg-soft);
   display: grid;
-  grid-template-columns: 120px 150px 1fr;
-  gap: 0.85rem;
+  grid-template-columns: 120px 160px 1fr;
+  gap: 0.8rem;
   align-items: end;
 }
 
@@ -1735,26 +2049,26 @@ h3 {
   font-size: 0.76rem;
   font-weight: 600;
   color: var(--ink-muted);
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.32rem;
 }
 
 .item-field .control {
-  padding: 0.58rem 0.8rem;
+  padding: 0.58rem 0.78rem;
   font-size: 0.88rem;
 }
 
 .enquiry-details-card {
-  margin-top: 1.75rem;
+  margin-top: 1.5rem;
   background: #FFFFFF;
   border: 1px solid var(--border-light);
   border-radius: var(--r-lg);
-  padding: clamp(1.4rem, 3vw, 2rem);
+  padding: clamp(1.3rem, 3vw, 2rem);
   box-shadow: var(--shadow-sm);
 }
 
 .enquiry-summary-box {
-  margin-top: 1.5rem;
-  padding-top: 1.25rem;
+  margin-top: 1.4rem;
+  padding-top: 1.2rem;
   border-top: 1px solid var(--border-light);
 }
 
@@ -1775,12 +2089,12 @@ h3 {
 }
 
 .enquiry-review-box {
-  margin-top: 1.35rem;
-  padding: 1.25rem 1.4rem;
+  margin-top: 1.25rem;
+  padding: 1.25rem 1.35rem;
   border-radius: var(--r-md);
   background: linear-gradient(160deg, #11141C 0%, #191E2A 100%);
   color: #FFFFFF;
-  border: 1px solid rgba(229, 184, 99, 0.3);
+  border: 1px solid rgba(229, 184, 99, 0.35);
 }
 
 .enquiry-error {
@@ -1794,31 +2108,45 @@ h3 {
   font-weight: 500;
 }
 
-@media (max-width: 720px) {
-  .drawer-item {
-    grid-template-columns: 1fr;
-  }
-  .item-fields-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
 .drawer-foot {
-  padding: 1.25rem clamp(1.25rem, 4vw, 3rem);
+  padding: 0.9rem clamp(1rem, 4vw, 3rem);
   border-top: 1px solid var(--border-light);
-  background: #FFFFFF;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 0.85rem;
-  flex-wrap: wrap;
-  box-shadow: 0 -6px 24px rgba(13, 15, 18, 0.05);
+  justify-content: space-between;
+  gap: 1rem;
+  flex-shrink: 0;
+  box-shadow: 0 -6px 24px rgba(13, 15, 18, 0.06);
 }
 
+.drawer-foot-inner {
+  width: 100%;
+  max-width: 1000px;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+}
+
+.drawer-foot-meta strong {
+  display: block;
+  font-size: 0.94rem;
+  color: var(--ink);
+}
+
+.drawer-foot-meta span {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+/* Lightbox & Toast */
 .lightbox {
   position: fixed;
   inset: 0;
-  z-index: 80;
+  z-index: 85;
   background: rgba(13, 15, 18, 0.92);
   backdrop-filter: blur(8px);
   display: none;
@@ -1827,9 +2155,7 @@ h3 {
   padding: 1.5rem;
 }
 
-.lightbox.open {
-  display: flex;
-}
+.lightbox.open { display: flex; }
 
 .lightbox-box {
   max-width: 920px;
@@ -1858,7 +2184,7 @@ h3 {
   transform: translateX(-50%) translateY(18px);
   background: var(--bg-obsidian);
   color: #FFFFFF;
-  padding: 0.78rem 1.35rem;
+  padding: 0.76rem 1.3rem;
   border-radius: var(--r-pill);
   font-size: 0.88rem;
   font-weight: 500;
@@ -1868,6 +2194,8 @@ h3 {
   box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
   border: 1px solid rgba(229, 184, 99, 0.32);
   transition: opacity 0.22s, transform 0.22s var(--ease);
+  max-width: calc(100vw - 2rem);
+  text-align: center;
 }
 
 .toast.show {
@@ -1884,8 +2212,13 @@ h3 {
 }
 
 /* ==========================================================================
-   Responsive Breakpoints
+   Responsive & Mobile Ergonomics
    ========================================================================== */
+@media (max-width: 1120px) {
+  .nav-cluster { display: none; }
+  .mobile-toggle { display: inline-flex; }
+}
+
 @media (max-width: 1080px) {
   .products-grid,
   .steps-grid,
@@ -1897,13 +2230,9 @@ h3 {
   }
 }
 
-@media (max-width: 1120px) {
-  .nav-cluster { display: none; }
-  .mobile-toggle { display: inline-flex; }
-}
-
 @media (max-width: 920px) {
   .hero-grid,
+  .page-hero-grid,
   .media-desk,
   .estimator-wrap,
   .why-grid,
@@ -1918,56 +2247,113 @@ h3 {
 }
 
 @media (max-width: 720px) {
+  /* Prevent iOS Safari auto-zoom on form focus */
+  input, select, textarea, .control, .search-box input, .item-field .control {
+    font-size: 16px !important;
+  }
+
+  /* Clean discoverable wrapped filter chips — zero mid-word clipping, zero oval blob */
   .segmented-filter {
     display: flex;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    max-width: 100%;
+    flex-wrap: wrap;
     width: 100%;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
+    border-radius: 14px;
+    padding: 0.35rem;
+    gap: 0.35rem;
   }
-  .segmented-filter::-webkit-scrollbar { display: none; }
-  .seg-btn { white-space: nowrap; flex-shrink: 0; }
+  .seg-btn {
+    flex: 1 1 auto;
+    text-align: center;
+    padding: 0.5rem 0.72rem;
+    font-size: 0.82rem;
+    border-radius: 10px;
+  }
   .search-box { max-width: 100%; flex: 1 1 100%; }
   #catSort { width: 100% !important; }
+
+  .qv-dialog { grid-template-columns: 1fr; max-height: 92dvh; }
+  .qv-media { border-right: none; border-bottom: 1px solid var(--border-light); min-height: 200px; padding: 1.25rem; }
+  .qv-media img { max-height: 180px; }
+  .qv-body { padding: 1.25rem; }
+
+  /* Compact 2-up Quantity + Size inside Enquiry cards on mobile */
+  .item-fields-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .item-fields-grid .item-field:last-child {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (max-width: 640px) {
-  html, body { overflow-x: clip; }
   .container { padding-inline: 1rem; }
-  .site-header { height: 66px; }
+  .site-header { height: 64px; }
   .header-inner { gap: 0.5rem; }
   .brand { gap: 0.5rem; min-width: 0; }
   .brand-logo { width: 36px; height: 36px; }
-  .brand-name { font-size: 0.95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .brand-name { font-size: 0.96rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .brand-sub { display: none; }
   .header-actions { gap: 0.45rem; }
-  .enquiry-pill { padding: 0.4rem 0.7rem; font-size: 0.8rem; gap: 0.35rem; }
+  .enquiry-pill { padding: 0.42rem 0.72rem; font-size: 0.8rem; gap: 0.35rem; }
   .enquiry-badge { min-width: 20px; height: 20px; font-size: 0.72rem; }
   .mobile-toggle { width: 38px; height: 38px; }
   .header-actions .btn-gold { display: none; }
-  .mobile-menu { inset: 66px 0 0 0; }
+  .mobile-menu { inset: 64px 0 0 0; }
+
+  /* Unblock hero crystal trophy photo on mobile */
+  .hero-stage {
+    aspect-ratio: auto;
+    display: flex;
+    flex-direction: column;
+  }
+  .hero-stage img {
+    aspect-ratio: 16 / 11;
+    width: 100%;
+    height: auto;
+  }
+  .hero-floating-card {
+    position: static;
+    border-radius: 0;
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    background: #141923;
+    flex-direction: row;
+    align-items: center;
+    padding: 0.9rem 1rem;
+  }
+  .hero-floating-card .btn { width: auto; flex-shrink: 0; }
 
   .hero-cta-row { flex-direction: column; align-items: stretch; }
   .hero-cta-row .btn { width: 100%; }
   .hero-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.65rem; }
   .metric strong { font-size: 1.15rem; }
   .metric span { font-size: 0.74rem; }
-  .hero-floating-card { flex-direction: column; align-items: flex-start; gap: 0.65rem; padding: 0.85rem 1rem; }
-  .hero-floating-card .btn { width: 100%; }
 
-  .bento-card { min-height: 260px; }
-  .bento-content { padding: 1.3rem; }
-  .media-desk { padding: 1.35rem; gap: 1.35rem; }
+  .bento-card { min-height: 245px; }
+  .bento-content { padding: 1.25rem; }
+  .media-desk { padding: 1.35rem; gap: 1.25rem; }
   .media-desk .btn { width: 100%; }
-  .panel-card, .receipt-card, .catalogue-toolbar { padding: 1.15rem; }
-  .receipt-total strong { font-size: 1.7rem; }
+  .panel-card, .receipt-card, .catalogue-toolbar, .hero-perk-card { padding: 1.15rem; }
+  .receipt-total strong { font-size: 1.65rem; }
   .receipt-line { font-size: 0.86rem; }
 
-  .products-grid,
+  /* Compact product cards on mobile */
+  .products-grid { grid-template-columns: 1fr; gap: 1.1rem; }
+  .product-stage { height: 195px; padding: 1rem; }
+  .product-stage img { max-height: 160px; }
+  .quick-view-hint { opacity: 1; background: rgba(18, 21, 28, 0.68); }
+
+  /* Compact 2-column Newspaper cards on mobile to cut 25-card scroll height in half */
+  .papers-directory-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+  .paper-card { padding: 0.85rem; }
+  .paper-card strong { font-size: 0.92rem; line-height: 1.2; }
+  .paper-card span.paper-reach { font-size: 0.73rem; }
+
   .steps-grid,
-  .papers-directory-grid,
+  .sector-cards-grid,
   .row-2,
   .receipt-btns,
   .footer-grid {
@@ -1977,16 +2363,15 @@ h3 {
   .preset-pill { text-align: center; }
 
   #quoteForm .btn,
-  #newsForm .btn,
-  .drawer-foot .btn {
+  #newsForm .btn {
     width: 100%;
   }
-  .drawer-foot {
-    padding: 0.85rem 1rem;
-    gap: 0.55rem;
-  }
-  .drawer-head { padding: 0.95rem 1rem; }
-  .drawer-list { padding: 1.15rem 1rem; }
+
+  .drawer-item { padding: 1rem; }
+  .drawer-item img { width: 62px; height: 62px; }
+  .drawer-head { padding: 0.85rem 1rem; }
+  .drawer-list { padding: 1.1rem 1rem 2rem; }
+  .drawer-foot { padding: 0.75rem 1rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -2013,14 +2398,13 @@ h3 {
       </a>
 
       <div class="nav-cluster">
-        <!-- Bar 1: Home, Our Work, Contact -->
         <nav class="nav-bar" aria-label="Site Navigation">
           <a href="index.html">Home</a>
           <a href="index.html#work">Our Work</a>
+          <a href="index.html#faq">FAQ</a>
           <a href="index.html#contact">Contact</a>
         </nav>
 
-        <!-- Bar 2: Catalogue & Newspaper Ads (Separated by gap) -->
         <nav class="nav-bar nav-bar-offerings" aria-label="Offerings Navigation">
           <a href="catalogue.html" class="active">Catalogue</a>
           <a href="newspaper-advertising.html">Newspaper Ads</a>
@@ -2036,38 +2420,59 @@ h3 {
           <span>Get a Quote</span>
           <svg class="icon-shift" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
         </a>
-        <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Menu" aria-expanded="false">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <svg class="icon-burger" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
         </button>
       </div>
     </div>
   </header>
 
   <div class="mobile-menu" id="mobileMenu">
-    <a href="index.html">Home</a>
-    <a href="catalogue.html" class="active">Catalogue &amp; Order Estimate</a>
-    <a href="newspaper-advertising.html">Newspaper Advertising</a>
-    <a href="index.html#work">Our Work</a>
-    <a href="index.html#contact">Contact &amp; Get a Quote</a>
-    <a href="tel:+919416085055" style="color: var(--gold-deep);">Call +91 94160 85055</a>
+    <div class="mobile-nav-group">
+      <span class="mobile-nav-label">Explore Offerings</span>
+      <a href="catalogue.html" class="m-link active"><span>Catalogue &amp; GST Estimator</span><span>&rarr;</span></a>
+      <a href="newspaper-advertising.html" class="m-link"><span>Newspaper Advertising (25+ Dailies)</span><span>&rarr;</span></a>
+      <span class="mobile-nav-label" style="margin-top: 0.6rem;">Agency</span>
+      <a href="index.html" class="m-link"><span>Home</span></a>
+      <a href="index.html#work" class="m-link"><span>Our Work</span></a>
+      <a href="index.html#faq" class="m-link"><span>Frequently Asked Questions</span></a>
+      <a href="index.html#contact" class="m-link"><span>Showroom &amp; Get a Quote</span></a>
+    </div>
+    <div class="mobile-quick-actions">
+      <a href="https://wa.me/919416085055?text=Hello%20Impact%20Advertising%20Agency%2C%20I%20would%20like%20a%20quotation." target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp Instant Quote</a>
+      <a href="tel:+919416085055" class="btn btn-surface tabular">Call +91 94160 85055</a>
+    </div>
   </div>
 
   <main>
-    <!-- Catalogue Studio Banner -->
+    <!-- Balanced 2-Column Catalogue Hero -->
     <section class="page-hero">
-      <div class="container hero-anim">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span>/</span>
-          <span style="color: var(--gold-bright);">Catalogue &amp; Estimate</span>
-        </nav>
-        <h1>Catalogue &amp; Order Estimate.</h1>
-        <p class="lead">
-          Browse our trophies, mementos, sports medals, corporate gift sets, and custom printing — or jump straight to the built-in GST Order Estimate Calculator below.
-        </p>
-        <div class="hero-cta-row" style="margin-top: 1.75rem;">
-          <a href="#products-list" class="btn btn-gold">Browse Products</a>
-          <a href="#estimate" class="btn btn-glass">Calculate GST Estimate</a>
+      <div class="container page-hero-grid">
+        <div class="hero-anim">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span style="color: var(--gold-bright);">Catalogue &amp; Estimate</span>
+          </nav>
+          <h1>Catalogue &amp; Order Estimate.</h1>
+          <p class="lead">
+            Browse trophies, mementos, sports medals, corporate gift sets, and custom printing. Tap any piece for details or use the built-in GST Order Estimate Calculator below.
+          </p>
+          <div class="hero-cta-row" style="margin-top: 1.65rem;">
+            <a href="#products-list" class="btn btn-gold">Browse Products</a>
+            <a href="#estimate" class="btn btn-glass">Calculate GST Estimate</a>
+          </div>
+        </div>
+
+        <div class="hero-perk-card hero-anim-delay">
+          <h3>Bulk &amp; Institutional Advantages</h3>
+          <ul class="perk-list">
+            <li><span class="perk-check">&#10003;</span><span>Free delivery above ₹5,000 product value (before GST)</span></li>
+            <li><span class="perk-check">&#10003;</span><span>WhatsApp layout &amp; engraving proof before production</span></li>
+            <li><span class="perk-check">&#10003;</span><span>Official 18% GST tax invoice for schools &amp; corporates</span></li>
+            <li><span class="perk-check">&#10003;</span><span>50+ physical models ready to inspect in Jhajjar</span></li>
+          </ul>
         </div>
       </div>
     </section>
@@ -2078,7 +2483,7 @@ h3 {
         <div class="catalogue-toolbar">
           <div class="search-box">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-            <input type="search" id="catSearch" placeholder="Search model code (e.g. ABS 102) or product..." aria-label="Search catalogue" />
+            <input type="search" id="catSearch" placeholder="Search model (e.g. ABS 102)..." aria-label="Search catalogue" />
           </div>
 
           <div class="segmented-filter" role="tablist" aria-label="Filter by Category" id="catTabs">
@@ -2086,7 +2491,7 @@ h3 {
             <button type="button" class="seg-btn" data-cat="Trophies">Trophies</button>
             <button type="button" class="seg-btn" data-cat="Corporate Mementos">Mementos</button>
             <button type="button" class="seg-btn" data-cat="Medals">Medals</button>
-            <button type="button" class="seg-btn" data-cat="Corporate Gifts">Corporate Gifts</button>
+            <button type="button" class="seg-btn" data-cat="Corporate Gifts">Gifts</button>
             <button type="button" class="seg-btn" data-cat="Branding & Printing">Printing</button>
           </div>
 
@@ -2106,7 +2511,7 @@ h3 {
       </div>
     </section>
 
-    <!-- Built-In Order Estimate Calculator (Inside Catalogue Page) -->
+    <!-- Built-In Order Estimate Calculator with Live Visual Model Preview -->
     <section class="section section-white" id="estimate">
       <div class="container">
         <div class="section-head">
@@ -2118,6 +2523,14 @@ h3 {
 
         <div class="estimator-wrap">
           <div class="panel-card">
+            <div class="calc-preview-strip" id="calcPreview">
+              <img id="calcPrevImg" src="https://impactadvertisingagency.store/__l5e/assets-v1/cc36edfd-e8a8-4999-893e-dc3699dfbae6/abs-102-clarity.webp" alt="ABS Trophy 102" />
+              <div>
+                <strong id="calcPrevName">ABS Trophy 102</strong>
+                <span id="calcPrevMeta">Trophies · Model ABS 102</span>
+              </div>
+            </div>
+
             <div class="field">
               <label for="calcModel">Product / model</label>
               <select id="calcModel" class="control"></select>
@@ -2209,7 +2622,7 @@ h3 {
     </section>
   </main>
 
-  <!-- Unified Footer (Identical on all 3 pages) -->
+  <!-- Unified Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
@@ -2231,6 +2644,7 @@ h3 {
           <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="index.html#work">Our Work</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
             <li><a href="index.html#contact">Contact &amp; Showroom</a></li>
             <li><a href="catalogue.html">Catalogue &amp; Estimate</a></li>
             <li><a href="newspaper-advertising.html">Newspaper Advertising</a></li>
@@ -2266,7 +2680,7 @@ h3 {
     </div>
   </footer>
 
-  <!-- Unified Enquiry Drawer -->
+  <!-- Unified Full-Screen Enquiry View -->
   <div class="backdrop" id="backdrop"></div>
   <aside class="drawer" id="drawer" aria-label="My Enquiry List">
     <div class="drawer-head">
@@ -2274,50 +2688,48 @@ h3 {
       <button type="button" id="closeDrawerBtn" class="btn btn-surface btn-sm" aria-label="Close Enquiry List">Close &times;</button>
     </div>
     <div class="drawer-list" id="drawerList"></div>
-    <div class="drawer-foot">
-      <button type="button" class="btn btn-wa" id="drawerWaBtn">Send Enquiry on WhatsApp</button>
-      <button type="button" class="btn btn-surface" id="drawerCopyBtn">Go to Quote Form</button>
-    </div>
+    <div class="drawer-foot"></div>
   </aside>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
 /* ==========================================================================
-   Impact Advertising Agency — Shared Data, Enquiry Drawer & Utilities
+   Impact Advertising Agency — Shared Data, Quick-View, Enquiry & Shell v3
    ========================================================================== */
 window.IMPACT = (function () {
   const WA_PHONE = '919416085055';
   const STORAGE_KEY = 'impact_enquiry_v2';
+  const DETAILS_KEY = 'impact_enquiry_details_v2';
 
   const PRODUCTS = [
     {
       id: 'abs-102', code: 'ABS 102', name: 'ABS Trophy 102', category: 'Trophies', pillar: 'Trophies & Mementos',
-      desc: 'Classic gold-finish ABS trophy ideal for school annual functions and cultural awards.',
+      desc: 'Classic gold-finish ABS trophy ideal for school annual functions, academic toppers, and cultural awards.',
       image: 'https://impactadvertisingagency.store/__l5e/assets-v1/cc36edfd-e8a8-4999-893e-dc3699dfbae6/abs-102-clarity.webp',
       sizes: [{ label: '12"', price: 188 }, { label: '10"', price: 158 }, { label: '8"', price: 132 }]
     },
     {
       id: 'abs-108', code: 'ABS 108', name: 'ABS Trophy 108', category: 'Trophies', pillar: 'Trophies & Mementos',
-      desc: 'Grand centerpiece championship trophy designed for major institutional and sports events.',
+      desc: 'Grand centerpiece championship trophy designed for major institutional ceremonies and sports tournaments.',
       image: 'https://impactadvertisingagency.store/__l5e/assets-v1/698c0ab5-f204-445d-bc6b-3e48e8c6d1bf/abs-108-clarity.webp',
-      sizes: [{ label: '65"', price: null }]
+      sizes: [{ label: '16.5"', price: null }, { label: '14"', price: null }]
     },
     {
       id: 'j-1008', code: 'J 1008', name: 'ABS Trophy J 1008', category: 'Trophies', pillar: 'Trophies & Mementos',
-      desc: 'Tall presentation trophy available in 3 tiered podium sizes for 1st, 2nd, and 3rd place.',
+      desc: 'Tall presentation trophy available in 3 tiered podium heights for 1st, 2nd, and 3rd place winners.',
       image: 'https://impactadvertisingagency.store/__l5e/assets-v1/08e7bc36-b597-4d87-8285-d680ad003f07/j-1008-clarity.webp',
       sizes: [{ label: '27"', price: 620 }, { label: '23"', price: 510 }, { label: '18"', price: 390 }]
     },
     {
       id: 'cp-115', code: 'CP 115', name: 'Corporate Memento CP 115', category: 'Corporate Mementos', pillar: 'Corporate Gifting',
-      desc: 'Executive desktop memento with generous custom engraving space for corporate feliciations.',
+      desc: 'Executive desktop memento with generous custom engraving space for corporate felicitations.',
       image: 'https://impactadvertisingagency.store/__l5e/assets-v1/8950dd79-7e2c-43c6-b9cb-c3b9fe31d2bb/cp-115-clarity.webp',
       sizes: [{ label: 'Standard', price: 340 }]
     },
     {
       id: 'cp-144', code: 'CP 144', name: 'Corporate Memento CP 144', category: 'Corporate Mementos', pillar: 'Corporate Gifting',
-      desc: 'Gold-plated acrylic appreciation plaque suited for chief guests, teachers, and leadership honors.',
+      desc: 'Gold-plated acrylic appreciation plaque suited for chief guests, faculty honors, and leadership awards.',
       image: 'https://impactadvertisingagency.store/assets/work-6-Cw6U1Srh.jpg',
       sizes: [{ label: '13"', price: 460 }, { label: '12"', price: 410 }]
     },
@@ -2335,19 +2747,19 @@ window.IMPACT = (function () {
     },
     {
       id: 'tw-24', code: 'TW 24', name: 'Medal TW 24', category: 'Medals', pillar: 'Trophies & Mementos',
-      desc: 'Die-cast metallic sports and academic medal supplied with customizable ribbon and center emblem.',
+      desc: 'Die-cast metallic sports and academic medal supplied with neck ribbon and custom center emblem.',
       image: 'https://impactadvertisingagency.store/__l5e/assets-v1/16842f20-c1f3-4ee3-b0d3-878b92806ac5/tw-24-clarity.webp',
       sizes: [{ label: 'Standard', price: 45 }]
     },
     {
       id: 'corp-set-01', code: 'CG 201', name: 'Executive Gift Set', category: 'Corporate Gifts', pillar: 'Corporate Gifting',
-      desc: 'Curated diary, metal pen, and insulated bottle gift box with custom corporate branding.',
+      desc: 'Curated diary, metal pen, and insulated bottle gift box with custom corporate logo printing.',
       image: 'https://impactadvertisingagency.store/assets/cat-corporate-gift-BNA5DOUD.jpg',
       sizes: [{ label: '3-Piece Set', price: null }, { label: '4-Piece Set', price: null }]
     },
     {
       id: 'metal-cup-01', code: 'MC 305', name: 'Championship Metal Cup', category: 'Trophies', pillar: 'Trophies & Mementos',
-      desc: 'Polished metal championship cup mounted on a weighted plinth for sports leagues.',
+      desc: 'Polished metal championship cup mounted on a weighted plinth for sports leagues and tournaments.',
       image: 'https://impactadvertisingagency.store/assets/cat-metalcup-CXk5p0nZ.jpg',
       sizes: [{ label: '16"', price: null }, { label: '14"', price: null }, { label: '12"', price: null }]
     },
@@ -2359,7 +2771,7 @@ window.IMPACT = (function () {
     },
     {
       id: 'print-pack-01', code: 'BP 401', name: 'Certificates & ID Cards Pack', category: 'Branding & Printing', pillar: 'Branding & Printing',
-      desc: 'High-resolution printed certificates, laminated ID cards, lanyards, and visiting cards.',
+      desc: 'High-resolution printed certificates, laminated ID cards, printed lanyards, and visiting cards.',
       image: 'https://impactadvertisingagency.store/assets/work-5-CLnflvXS.jpg',
       sizes: [{ label: '100 pcs+', price: null }, { label: '500 pcs+', price: null }]
     }
@@ -2382,7 +2794,7 @@ window.IMPACT = (function () {
     { name: 'Nai Dunia', lang: 'Hindi', reach: 'Madhya Pradesh & Chhattisgarh' },
     { name: 'Lokmat Samachar', lang: 'Hindi', reach: 'Maharashtra & Central India' },
     { name: 'The Times of India', lang: 'English', reach: 'All Major Indian Metros & NCR' },
-    { name: 'Hindustan Times', lang: 'English', reach: 'Delhi NCR, Haryana, Chandigarh & Mumbai' },
+    { name: 'Hindustan Times', lang: 'English', reach: 'Delhi NCR, Haryana & Mumbai' },
     { name: 'The Tribune', lang: 'English', reach: 'Haryana, Chandigarh, Punjab & HP' },
     { name: 'The Indian Express', lang: 'English', reach: 'Delhi NCR & National Editions' },
     { name: 'The Hindu', lang: 'English', reach: 'National & South India Editions' },
@@ -2390,10 +2802,15 @@ window.IMPACT = (function () {
     { name: 'Deccan Herald', lang: 'English', reach: 'Karnataka & South India' },
     { name: 'The Pioneer', lang: 'English', reach: 'Delhi NCR, Lucknow & Bhopal' },
     { name: 'The Statesman', lang: 'English', reach: 'Delhi & Kolkata' },
-    { name: 'Financial Express', lang: 'English', reach: 'National Tenders & Financial Notices' }
+    { name: 'Financial Express', lang: 'English', reach: 'Tenders & Financial Notices' }
   ];
 
-  const WA_ICON_SVG = `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.96 1.38-.5.08-1.15.11-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.17 1.4z"/></svg>`;
+  const WA_ICON_SVG = `<svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.96 1.38-.5.08-1.15.11-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.17 1.4z"/></svg>`;
+
+  let reviewOpen = false;
+  let formError = '';
+  let attachedLogoName = '';
+  const listeners = [];
 
   function inr(n) {
     return '₹' + Number(n).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -2417,8 +2834,6 @@ window.IMPACT = (function () {
     catch { return []; }
   }
 
-  const listeners = [];
-
   function onEnquiryChange(fn) {
     listeners.push(fn);
   }
@@ -2438,14 +2853,9 @@ window.IMPACT = (function () {
     setEnquiry(list);
   }
 
-  const DETAILS_KEY = 'impact_enquiry_details_v2';
-  let reviewOpen = false;
-  let formError = '';
-
   function getDetails() {
-    try {
-      return JSON.parse(localStorage.getItem(DETAILS_KEY) || '{}');
-    } catch { return {}; }
+    try { return JSON.parse(localStorage.getItem(DETAILS_KEY) || '{}'); }
+    catch { return {}; }
   }
 
   function saveDetails(patch) {
@@ -2457,15 +2867,19 @@ window.IMPACT = (function () {
   function addEnquiryItem(item) {
     const list = getEnquiry();
     const existing = list.find(x => x.id === item.id && x.size === item.size);
-    if (existing) existing.qty += (item.qty || 10);
-    else list.push({ custom: '', ...item, qty: item.qty || 10 });
+    if (existing) {
+      existing.qty += (item.qty || 10);
+      if (item.custom) existing.custom = item.custom;
+    } else {
+      list.push({ custom: item.custom || '', ...item, qty: item.qty || 10 });
+    }
     reviewOpen = false;
     setEnquiry(list);
   }
 
   function openDrawer() {
-    const t = document.getElementById('toast');
-    if (t) t.classList.remove('show');
+    document.getElementById('toast')?.classList.remove('show');
+    closeMobileMenu();
     document.getElementById('drawer')?.classList.add('open');
     document.getElementById('backdrop')?.classList.add('open');
     document.body.style.overflow = 'hidden';
@@ -2478,6 +2892,113 @@ window.IMPACT = (function () {
     document.body.style.overflow = '';
   }
 
+  function closeMobileMenu() {
+    const mBtn = document.getElementById('mobileToggle');
+    const mMenu = document.getElementById('mobileMenu');
+    if (mMenu?.classList.contains('open')) {
+      mMenu.classList.remove('open');
+      mBtn?.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+  }
+
+  /* Quick-View Product Modal (Injected automatically on any page with products) */
+  function ensureQuickViewModal() {
+    if (document.getElementById('qvModal')) return;
+    const wrap = document.createElement('div');
+    wrap.className = 'qv-modal';
+    wrap.id = 'qvModal';
+    wrap.setAttribute('role', 'dialog');
+    wrap.setAttribute('aria-modal', 'true');
+    wrap.setAttribute('aria-label', 'Product Details');
+    wrap.innerHTML = `<div class="qv-dialog" id="qvDialog"></div>`;
+    document.body.appendChild(wrap);
+    wrap.addEventListener('click', (e) => { if (e.target === wrap) closeQuickView(); });
+  }
+
+  function closeQuickView() {
+    document.getElementById('qvModal')?.classList.remove('open');
+  }
+
+  function openQuickView(productId, initialSizeIdx = 0) {
+    const p = PRODUCTS.find(x => x.id === productId);
+    if (!p) return;
+    ensureQuickViewModal();
+    let sIdx = initialSizeIdx;
+    let qty = 10;
+    let customNote = '';
+
+    const modal = document.getElementById('qvModal');
+    const dialog = document.getElementById('qvDialog');
+
+    function renderQV() {
+      const sz = p.sizes[sIdx] || p.sizes[0];
+      const priceHtml = sz.price
+        ? `<strong class="tabular" style="font-size: 1.35rem; color: var(--ink);">${inr(sz.price)}</strong> <span style="color: var(--ink-muted); font-size: 0.88rem;">/ pc + 18% GST</span>`
+        : `<strong style="font-size: 1.15rem; color: var(--ink);">Quotation on request</strong>`;
+
+      dialog.innerHTML = `
+        <button type="button" class="qv-close" id="qvCloseBtn" aria-label="Close details">&times;</button>
+        <div class="qv-media">
+          <img src="${p.image}" alt="${p.name}" />
+        </div>
+        <div class="qv-body">
+          <span class="product-type" style="color: var(--gold-deep); font-weight: 600;">${p.category} · Model ${p.code}</span>
+          <h3 style="margin-top: 0.25rem; font-size: 1.55rem;">${p.name}</h3>
+          <p style="margin-top: 0.5rem; font-size: 0.92rem; color: var(--ink-muted);">${p.desc}</p>
+          <div style="margin-top: 1rem;">${priceHtml}</div>
+
+          <div style="margin-top: 1.1rem;">
+            <label style="display: block; font-size: 0.8rem; font-weight: 600; margin-bottom: 0.4rem;">Select size</label>
+            <div class="size-row" style="margin-top: 0;">
+              ${p.sizes.map((s, i) => `<button type="button" class="size-chip ${i === sIdx ? 'active' : ''}" data-qv-sidx="${i}">${s.label}${s.price ? ' · ' + inr(s.price) : ''}</button>`).join('')}
+            </div>
+          </div>
+
+          <div class="row-2" style="margin-top: 1.1rem; margin-bottom: 0.9rem;">
+            <div class="field">
+              <label for="qvQty">Quantity</label>
+              <input id="qvQty" type="number" min="1" max="5000" class="control tabular" value="${qty}" style="padding: 0.62rem 0.8rem;" />
+            </div>
+            <div class="field">
+              <label for="qvCustom">Engraving / Logo note</label>
+              <input id="qvCustom" type="text" class="control" value="${customNote.replace(/"/g, '&quot;')}" placeholder="Event title, logo..." style="padding: 0.62rem 0.8rem;" />
+            </div>
+          </div>
+
+          <div style="margin-top: auto; padding-top: 0.75rem; display: flex; gap: 0.6rem; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold btn-sm" id="qvAddBtn" style="flex: 1;">+ Add to Enquiry List</button>
+            <button type="button" class="btn btn-wa btn-sm" id="qvWaBtn">${WA_ICON_SVG}<span>WhatsApp</span></button>
+          </div>
+        </div>
+      `;
+
+      dialog.querySelector('#qvCloseBtn').addEventListener('click', closeQuickView);
+      dialog.querySelectorAll('[data-qv-sidx]').forEach(b => b.addEventListener('click', () => {
+        qty = Math.max(1, parseInt(dialog.querySelector('#qvQty').value, 10) || 10);
+        customNote = dialog.querySelector('#qvCustom').value;
+        sIdx = Number(b.dataset.qvSidx);
+        renderQV();
+      }));
+      dialog.querySelector('#qvAddBtn').addEventListener('click', () => {
+        const finalQty = Math.max(1, parseInt(dialog.querySelector('#qvQty').value, 10) || 10);
+        const finalCustom = dialog.querySelector('#qvCustom').value.trim();
+        addEnquiryItem({ id: p.id, code: p.code, name: p.name, size: sz.label, qty: finalQty, custom: finalCustom, image: p.image });
+        closeQuickView();
+        toast(`Added ${finalQty} × ${p.name} (${sz.label}) to enquiry`);
+      });
+      dialog.querySelector('#qvWaBtn').addEventListener('click', () => {
+        const finalQty = Math.max(1, parseInt(dialog.querySelector('#qvQty').value, 10) || 10);
+        const finalCustom = dialog.querySelector('#qvCustom').value.trim();
+        wa(`Hello Impact Advertising Agency, I would like a quote for ${finalQty} pcs of ${p.name} (${p.code}, Size: ${sz.label})${finalCustom ? ' · Note: ' + finalCustom : ''}.`);
+      });
+    }
+
+    renderQV();
+    modal.classList.add('open');
+  }
+
+  /* Full-Screen Enquiry Rendering */
   function syncEnquiryUI() {
     const list = getEnquiry();
     const badge = document.getElementById('enquiryBadge');
@@ -2486,20 +3007,22 @@ window.IMPACT = (function () {
       badge.classList.toggle('active', list.length > 0);
     }
     const box = document.getElementById('drawerList');
+    const foot = document.querySelector('.drawer-foot');
     if (!box) return;
 
     const intro = `
       <div class="enquiry-intro">
         <h2>Your enquiry list.</h2>
-        <p>This is not a cart — nothing is paid online. Add quantities, sizes, and customization for each product, then request one quotation for all of them.</p>
+        <p>This is not a cart — nothing is paid online. Add quantities, sizes, and customization for each product, then request one combined quotation.</p>
       </div>
     `;
 
     if (!list.length) {
+      if (foot) foot.style.display = 'none';
       box.innerHTML = intro + `
-        <div class="panel-card" style="text-align: center; padding: 3.5rem 2rem; border-style: dashed;">
-          <p style="color: var(--ink-muted); font-size: 1rem;">Your enquiry list is empty.</p>
-          <div style="margin-top: 1.5rem; display: flex; justify-content: center; gap: 0.75rem; flex-wrap: wrap;">
+        <div class="panel-card" style="text-align: center; padding: 3.25rem 1.75rem; border-style: dashed;">
+          <p style="color: var(--ink-muted); font-size: 1rem;">Your enquiry list is currently empty.</p>
+          <div style="margin-top: 1.4rem; display: flex; justify-content: center; gap: 0.75rem; flex-wrap: wrap;">
             <a href="catalogue.html" class="btn btn-gold btn-sm">Browse Catalogue</a>
             <a href="index.html#contact" class="btn btn-surface btn-sm" id="emptyCustomLink">Submit a Custom Requirement</a>
           </div>
@@ -2510,6 +3033,7 @@ window.IMPACT = (function () {
 
     const details = getDetails();
     let estSubtotal = 0;
+    let totalPcs = 0;
     let hasPriced = false;
 
     const itemsHtml = list.map((item, i) => {
@@ -2517,47 +3041,59 @@ window.IMPACT = (function () {
       const sizes = prod ? prod.sizes : [{ label: item.size, price: null }];
       const activeSz = sizes.find(s => s.label === item.size) || sizes[0];
       const catLabel = prod ? prod.category : 'Product';
+      totalPcs += Number(item.qty) || 0;
       if (activeSz && activeSz.price) {
         estSubtotal += activeSz.price * item.qty;
         hasPriced = true;
       }
       const priceNote = activeSz && activeSz.price
-        ? `${inr(activeSz.price)} / pc · Subtotal: ${inr(activeSz.price * item.qty)} + GST`
+        ? `${inr(activeSz.price)}/pc · Subtotal ${inr(activeSz.price * item.qty)} + GST`
         : 'Price on enquiry';
 
       return `
         <div class="drawer-item">
-          <img src="${item.image}" alt="${item.name}" />
-          <div class="drawer-item-meta">
-            <div class="drawer-item-top">
-              <div>
-                <span class="item-sub" style="color: var(--gold-deep); font-weight: 600;">${catLabel}</span>
-                <strong>${item.name}</strong>
-                <span class="item-sub">Model ${item.code} · <span class="tabular">${priceNote}</span></span>
-              </div>
-              <button type="button" class="btn btn-remove btn-sm" data-rm="${i}" aria-label="Remove ${item.name}">Remove</button>
+          <div class="drawer-item-header">
+            <img src="${item.image}" alt="${item.name}" />
+            <div class="drawer-item-title-wrap">
+              <span class="item-sub" style="color: var(--gold-deep); font-weight: 600; margin-top: 0;">${catLabel}</span>
+              <strong>${item.name}</strong>
+              <span class="item-sub">Model ${item.code} · <span class="tabular">${priceNote}</span></span>
             </div>
+            <button type="button" class="btn btn-remove btn-sm" data-rm="${i}" aria-label="Remove ${item.name}">Remove</button>
+          </div>
 
-            <div class="item-fields-grid">
-              <div class="item-field">
-                <label for="enq-qty-${i}">Quantity</label>
-                <input id="enq-qty-${i}" type="number" min="1" max="10000" class="control tabular" data-item-qty="${i}" value="${item.qty}" />
-              </div>
-              <div class="item-field">
-                <label for="enq-size-${i}">Size</label>
-                <select id="enq-size-${i}" class="control" data-item-size="${i}">
-                  ${sizes.map(s => `<option value="${s.label.replace(/"/g, '&quot;')}" ${s.label === item.size ? 'selected' : ''}>${s.label}${s.price ? ' (' + inr(s.price) + ')' : ''}</option>`).join('')}
-                </select>
-              </div>
-              <div class="item-field">
-                <label for="enq-custom-${i}">Customization</label>
-                <input id="enq-custom-${i}" type="text" class="control" data-item-custom="${i}" value="${(item.custom || '').replace(/"/g, '&quot;')}" placeholder="Engraving text, logo, ribbon color..." />
-              </div>
+          <div class="item-fields-grid">
+            <div class="item-field">
+              <label for="enq-qty-${i}">Quantity</label>
+              <input id="enq-qty-${i}" type="number" min="1" max="10000" class="control tabular" data-item-qty="${i}" value="${item.qty}" />
+            </div>
+            <div class="item-field">
+              <label for="enq-size-${i}">Size</label>
+              <select id="enq-size-${i}" class="control" data-item-size="${i}">
+                ${sizes.map(s => `<option value="${s.label.replace(/"/g, '&quot;')}" ${s.label === item.size ? 'selected' : ''}>${s.label}${s.price ? ' (' + inr(s.price) + ')' : ''}</option>`).join('')}
+              </select>
+            </div>
+            <div class="item-field">
+              <label for="enq-custom-${i}">Customization</label>
+              <input id="enq-custom-${i}" type="text" class="control" data-item-custom="${i}" value="${(item.custom || '').replace(/"/g, '&quot;')}" placeholder="Engraving wording, logo, ribbon color..." />
             </div>
           </div>
         </div>
       `;
     }).join('');
+
+    if (foot) {
+      foot.style.display = 'flex';
+      foot.innerHTML = `
+        <div class="drawer-foot-inner">
+          <div class="drawer-foot-meta">
+            <strong class="tabular">${list.length} product${list.length === 1 ? '' : 's'} (${totalPcs} pcs)</strong>
+            <span class="tabular">${hasPriced ? 'Est. ' + inr(estSubtotal) + ' + GST' : 'Custom quotation'}</span>
+          </div>
+          <button type="button" class="btn btn-gold btn-sm" id="footJumpReviewBtn">Review &amp; Send Quote &darr;</button>
+        </div>
+      `;
+    }
 
     const summaryLines = list.map(item => {
       const cust = item.custom ? ` · ${item.custom}` : '';
@@ -2565,31 +3101,32 @@ window.IMPACT = (function () {
     }).join('');
 
     const estLine = hasPriced
-      ? `<div style="margin-top: 0.85rem; padding-top: 0.75rem; border-top: 1px dashed var(--border-strong); display: flex; justify-content: space-between; font-size: 0.92rem;"><span>Estimated subtotal (priced items, before GST)</span><strong class="tabular">${inr(estSubtotal)}</strong></div>`
+      ? `<div style="margin-top: 0.85rem; padding-top: 0.75rem; border-top: 1px dashed var(--border-strong); display: flex; justify-content: space-between; font-size: 0.92rem;"><span>Estimated subtotal (priced items, before 18% GST)</span><strong class="tabular">${inr(estSubtotal)}</strong></div>`
       : '';
 
     const reviewCard = reviewOpen ? `
-      <div class="enquiry-review-box">
+      <div class="enquiry-review-box" id="enquiryConfirmBox">
         <div style="display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;">
-          <h3 style="color: #FFFFFF; font-size: 1.25rem;">Ready to send your enquiry</h3>
+          <h3 style="color: #FFFFFF; font-size: 1.22rem;">Ready to send your enquiry</h3>
           <span class="receipt-tag">${list.length} product${list.length === 1 ? '' : 's'}</span>
         </div>
-        <p style="margin-top: 0.5rem; font-size: 0.9rem; color: rgba(255,255,255,0.78);">
+        <p style="margin-top: 0.5rem; font-size: 0.9rem; color: rgba(255,255,255,0.8);">
           <strong>${details.name || ''}</strong> · ${details.phone || ''}${details.org ? ' · ' + details.org : ''}${details.date ? ' · Needed by ' + details.date : ''}
+          ${attachedLogoName ? `<br/>Logo/Reference file noted: <strong>${attachedLogoName}</strong> (attach file once WhatsApp/Email opens)` : ''}
         </p>
         <div style="margin-top: 1.15rem; display: flex; flex-wrap: wrap; gap: 0.7rem;">
-          <button type="button" class="btn btn-wa btn-sm" id="confirmEnqWa">Send Enquiry via WhatsApp</button>
+          <button type="button" class="btn btn-wa btn-sm" id="confirmEnqWa">${WA_ICON_SVG}<span>Send Enquiry via WhatsApp</span></button>
           <button type="button" class="btn btn-gold btn-sm" id="confirmEnqEmail">Send Enquiry via Email</button>
         </div>
       </div>
     ` : '';
 
     box.innerHTML = intro + itemsHtml + `
-      <div class="enquiry-details-card">
-        <div style="display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.25rem;">
+      <div class="enquiry-details-card" id="enquiryDetailsCard">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1.25rem;">
           <h3>Your details</h3>
-          <div style="display: flex; gap: 0.5rem;">
-            <a href="catalogue.html" class="btn btn-surface btn-sm">+ Add More Products</a>
+          <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+            <a href="catalogue.html" class="btn btn-surface btn-sm">+ Add More</a>
             <button type="button" class="btn btn-remove btn-sm" id="clearAllEnqBtn">Clear List</button>
           </div>
         </div>
@@ -2600,8 +3137,8 @@ window.IMPACT = (function () {
             <input id="enqName" type="text" class="control" data-detail="name" value="${(details.name || '').replace(/"/g, '&quot;')}" placeholder="Your full name" />
           </div>
           <div class="field">
-            <label for="enqPhone">Phone *</label>
-            <input id="enqPhone" type="tel" class="control" data-detail="phone" value="${(details.phone || '').replace(/"/g, '&quot;')}" placeholder="10-digit mobile / WhatsApp" />
+            <label for="enqPhone">Phone / WhatsApp *</label>
+            <input id="enqPhone" type="tel" class="control" data-detail="phone" value="${(details.phone || '').replace(/"/g, '&quot;')}" placeholder="10-digit mobile number" />
           </div>
         </div>
 
@@ -2622,9 +3159,17 @@ window.IMPACT = (function () {
             <input id="enqDate" type="date" class="control" data-detail="date" value="${(details.date || '').replace(/"/g, '&quot;')}" />
           </div>
           <div class="field">
-            <label for="enqNotes">Notes</label>
-            <input id="enqNotes" type="text" class="control" data-detail="notes" value="${(details.notes || '').replace(/"/g, '&quot;')}" placeholder="Event details, delivery location, or special requests" />
+            <label for="enqLogo">Logo / Reference artwork (optional)</label>
+            <label class="file-attach-label" for="enqLogo">
+              <span>${attachedLogoName ? 'Attached: ' + attachedLogoName : 'Choose JPG, PNG, or PDF (up to 10 MB)'}</span>
+              <input id="enqLogo" type="file" accept=".jpg,.jpeg,.png,.pdf,.webp" style="display: none;" />
+            </label>
           </div>
+        </div>
+
+        <div class="field">
+          <label for="enqNotes">Notes</label>
+          <input id="enqNotes" type="text" class="control" data-detail="notes" value="${(details.notes || '').replace(/"/g, '&quot;')}" placeholder="Event details, delivery city, or special instructions" />
         </div>
 
         <div class="enquiry-summary-box">
@@ -2645,30 +3190,31 @@ window.IMPACT = (function () {
   }
 
   function initSharedShell() {
-    /* Header scroll shadow */
     window.addEventListener('scroll', () => {
       document.getElementById('siteHeader')?.classList.toggle('scrolled', window.scrollY > 12);
     }, { passive: true });
 
-    /* Mobile Menu */
     const mBtn = document.getElementById('mobileToggle');
     const mMenu = document.getElementById('mobileMenu');
     if (mBtn && mMenu) {
       mBtn.addEventListener('click', () => {
         const open = mMenu.classList.toggle('open');
         mBtn.setAttribute('aria-expanded', String(open));
+        document.body.style.overflow = open ? 'hidden' : '';
       });
-      mMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-        mMenu.classList.remove('open');
-        mBtn.setAttribute('aria-expanded', 'false');
-      }));
+      mMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMobileMenu));
     }
 
-    /* Drawer bindings */
     document.getElementById('openDrawerBtn')?.addEventListener('click', openDrawer);
     document.getElementById('closeDrawerBtn')?.addEventListener('click', closeDrawer);
     document.getElementById('backdrop')?.addEventListener('click', closeDrawer);
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeDrawer(); });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeQuickView();
+        closeDrawer();
+        closeMobileMenu();
+      }
+    });
 
     function buildEnquiryMessage() {
       const list = getEnquiry();
@@ -2681,6 +3227,7 @@ window.IMPACT = (function () {
         d.email ? `Email: ${d.email}` : null,
         d.org ? `Organization: ${d.org}` : null,
         d.date ? `Required Date: ${d.date}` : null,
+        attachedLogoName ? `Logo/Artwork File: ${attachedLogoName} (attaching in chat)` : null,
         d.notes ? `Notes: ${d.notes}` : null,
         '',
         'Products:',
@@ -2688,29 +3235,49 @@ window.IMPACT = (function () {
       ].filter(v => v !== null).join('\n');
     }
 
+    function triggerReviewValidation() {
+      const d = getDetails();
+      if (!d.name || !d.name.trim()) {
+        formError = 'Please enter your name.';
+        reviewOpen = false;
+        syncEnquiryUI();
+        document.getElementById('enqName')?.focus();
+        return;
+      }
+      if (!d.phone || !d.phone.trim()) {
+        formError = 'Please enter your phone / WhatsApp number.';
+        reviewOpen = false;
+        syncEnquiryUI();
+        document.getElementById('enqPhone')?.focus();
+        return;
+      }
+      formError = '';
+      reviewOpen = true;
+      syncEnquiryUI();
+      setTimeout(() => document.getElementById('enquiryConfirmBox')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 50);
+    }
+
+    document.querySelector('.drawer-foot')?.addEventListener('click', (e) => {
+      if (e.target.closest('#footJumpReviewBtn')) {
+        const d = getDetails();
+        if (d.name?.trim() && d.phone?.trim()) {
+          triggerReviewValidation();
+        } else {
+          document.getElementById('enquiryDetailsCard')?.scrollIntoView({ behavior: 'smooth' });
+          setTimeout(() => (!d.name?.trim() ? document.getElementById('enqName') : document.getElementById('enqPhone'))?.focus(), 350);
+        }
+      }
+    });
+
     const drawerListEl = document.getElementById('drawerList');
     drawerListEl?.addEventListener('click', (e) => {
       const list = getEnquiry();
       if (e.target.closest('#emptyCustomLink')) { closeDrawer(); return; }
-      if (e.target.closest('#clearAllEnqBtn')) { reviewOpen = false; formError = ''; setEnquiry([]); return; }
+      if (e.target.closest('#clearAllEnqBtn')) { reviewOpen = false; formError = ''; attachedLogoName = ''; setEnquiry([]); return; }
       const rm = e.target.closest('[data-rm]');
       if (rm) { list.splice(Number(rm.dataset.rm), 1); reviewOpen = false; setEnquiry(list); return; }
-
-      if (e.target.closest('#reviewEnqBtn')) {
-        const d = getDetails();
-        if (!d.name || !d.name.trim()) { formError = 'Please enter your name.'; reviewOpen = false; syncEnquiryUI(); return; }
-        if (!d.phone || !d.phone.trim()) { formError = 'Please enter your phone number.'; reviewOpen = false; syncEnquiryUI(); return; }
-        formError = '';
-        reviewOpen = true;
-        syncEnquiryUI();
-        return;
-      }
-
-      if (e.target.closest('#confirmEnqWa')) {
-        wa(buildEnquiryMessage());
-        return;
-      }
-
+      if (e.target.closest('#reviewEnqBtn')) { triggerReviewValidation(); return; }
+      if (e.target.closest('#confirmEnqWa')) { wa(buildEnquiryMessage()); return; }
       if (e.target.closest('#confirmEnqEmail')) {
         const d = getDetails();
         window.location.href = `mailto:impactadagency2@gmail.com?subject=${encodeURIComponent(`Product Enquiry (${list.length} items) — ${d.name || 'Client'}`)}&body=${encodeURIComponent(buildEnquiryMessage())}`;
@@ -2719,6 +3286,11 @@ window.IMPACT = (function () {
 
     drawerListEl?.addEventListener('change', (e) => {
       const list = getEnquiry();
+      if (e.target.id === 'enqLogo') {
+        attachedLogoName = e.target.files?.[0]?.name || '';
+        syncEnquiryUI();
+        return;
+      }
       const szSel = e.target.closest('[data-item-size]');
       if (szSel) {
         const i = Number(szSel.dataset.itemSize);
@@ -2755,25 +3327,6 @@ window.IMPACT = (function () {
       }
     });
 
-    document.getElementById('drawerWaBtn')?.addEventListener('click', () => {
-      const list = getEnquiry();
-      if (!list.length) { wa('Hello Impact Advertising Agency, I would like to request a quotation.'); return; }
-      wa(buildEnquiryMessage());
-    });
-
-    document.getElementById('drawerCopyBtn')?.addEventListener('click', () => {
-      const list = getEnquiry();
-      const qNotes = document.getElementById('qNotes');
-      if (qNotes && list.length) {
-        qNotes.value = list.map(x => `${x.qty} × ${x.name} (${x.code}, ${x.size})`).join('; ');
-        closeDrawer();
-        document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
-      } else {
-        closeDrawer();
-        window.location.href = 'index.html#contact';
-      }
-    });
-
     syncEnquiryUI();
   }
 
@@ -2789,6 +3342,7 @@ window.IMPACT = (function () {
     addEnquiryItem,
     removeEnquiryItem,
     onEnquiryChange,
+    openQuickView,
     openDrawer,
     closeDrawer,
     initSharedShell
@@ -2798,7 +3352,7 @@ window.IMPACT = (function () {
   </script>
   <script>
     (function () {
-      const { PRODUCTS, WA_ICON_SVG, inr, wa, toast, isInEnquiry, addEnquiryItem, removeEnquiryItem, onEnquiryChange, openDrawer, initSharedShell } = window.IMPACT;
+      const { PRODUCTS, WA_ICON_SVG, inr, wa, toast, isInEnquiry, addEnquiryItem, removeEnquiryItem, onEnquiryChange, openQuickView, openDrawer, initSharedShell } = window.IMPACT;
       initSharedShell();
 
       const params = new URLSearchParams(window.location.search);
@@ -2842,14 +3396,15 @@ window.IMPACT = (function () {
           const priceHtml = sz.price ? `<strong class="tabular">${inr(sz.price)}</strong> / pc + GST` : `<strong>Price on enquiry</strong>`;
           return `
             <article class="product-card">
-              <div class="product-stage">
+              <div class="product-stage" data-qv="${p.id}">
                 <span class="sku-pill">${p.code}</span>
+                <span class="quick-view-hint">Details</span>
                 <img src="${p.image}" alt="${p.name}" loading="lazy" />
               </div>
               <div class="product-info">
                 <span class="product-type">${p.category}</span>
-                <h3 class="product-name">${p.name}</h3>
-                <p style="font-size: 0.83rem; color: var(--ink-muted); margin-top: 0.4rem; line-height: 1.45;">${p.desc}</p>
+                <h3 class="product-name" data-qv="${p.id}">${p.name}</h3>
+                <p style="font-size: 0.83rem; color: var(--ink-muted); margin-top: 0.35rem; line-height: 1.45;">${p.desc}</p>
                 <div class="size-row">
                   ${p.sizes.map((s, i) => `<button type="button" class="size-chip ${i === idx ? 'active' : ''}" data-pid="${p.id}" data-sidx="${i}">${s.label}</button>`).join('')}
                 </div>
@@ -2870,6 +3425,11 @@ window.IMPACT = (function () {
       }
 
       document.getElementById('catalogueGrid').addEventListener('click', (e) => {
+        const qv = e.target.closest('[data-qv]');
+        if (qv && !e.target.closest('button')) {
+          openQuickView(qv.dataset.qv, selectedSizes[qv.dataset.qv] || 0);
+          return;
+        }
         const sBtn = e.target.closest('[data-pid]');
         if (sBtn) { selectedSizes[sBtn.dataset.pid] = Number(sBtn.dataset.sidx); render(); return; }
         if (e.target.closest('[data-goto-enquiry]')) { openDrawer(); return; }
@@ -2907,7 +3467,7 @@ window.IMPACT = (function () {
       document.getElementById('catSort').addEventListener('change', (e) => { sortMode = e.target.value; render(); });
       document.getElementById('customRefWaBtn').addEventListener('click', () => wa('Hello Impact Advertising Agency, I have a custom product / reference image I would like quoted.'));
 
-      /* Order Estimate Calculator (Built into Catalogue) */
+      /* Order Estimate Calculator with Live Visual Preview */
       const priced = PRODUCTS.filter(p => p.sizes.some(s => s.price !== null));
       const calcModel = document.getElementById('calcModel');
       const calcSize = document.getElementById('calcSize');
@@ -2921,6 +3481,10 @@ window.IMPACT = (function () {
         const p = priced[Number(calcModel.value)];
         const valid = p.sizes.filter(s => s.price !== null);
         calcSize.innerHTML = valid.map((s, i) => `<option value="${i}">${s.label} — ${inr(s.price)} / pc</option>`).join('');
+        document.getElementById('calcPrevImg').src = p.image;
+        document.getElementById('calcPrevImg').alt = p.name;
+        document.getElementById('calcPrevName').textContent = p.name;
+        document.getElementById('calcPrevMeta').textContent = `${p.category} · Model ${p.code}`;
         updateCalc();
       }
       function updateCalc() {
@@ -2947,7 +3511,7 @@ window.IMPACT = (function () {
           delEl.style.color = '#E5B863';
           document.getElementById('delText').textContent = 'Unlocked! Qualifies for free delivery (above ₹5,000 before GST).';
         } else {
-          delEl.textContent = 'To be confirmed';
+          delEl.textContent = 'Based on distance';
           delEl.style.color = '#FFFFFF';
           document.getElementById('delText').textContent = `Add ${inr(rem)} more (before GST) to unlock free delivery.`;
         }
