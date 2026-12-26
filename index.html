@@ -1,0 +1,3093 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impact Advertising Agency — Trophies, Mementos, Corporate Gifts & Branding</title>
+  <meta name="description" content="16 years of crafting trophies, awards, mementos, corporate gifts, custom printing, and national newspaper advertising in Jhajjar, Haryana." />
+  <meta name="theme-color" content="#0D0F12" />
+  <link rel="icon" href="https://impactadvertisingagency.store/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+/* ==========================================================================
+   Impact Advertising Agency — Shared Design System
+   Obsidian Studio & Burnished Gold Atelier (Playfair Display + Outfit)
+   ========================================================================== */
+:root {
+  --bg-obsidian: #0D0F12;
+  --bg-obsidian-2: #151921;
+  --bg-gallery: #F8F8FA;
+  --bg-surface: #FFFFFF;
+  --bg-soft: #F1F2F6;
+
+  --ink: #12151C;
+  --ink-muted: #586070;
+  --ink-light: rgba(255, 255, 255, 0.76);
+
+  --gold: #C8923A;
+  --gold-bright: #E5B863;
+  --gold-deep: #A6721F;
+  --gold-soft: rgba(200, 146, 58, 0.12);
+
+  --wa: #1B9A4E;
+  --wa-bright: #25B861;
+
+  --border-light: rgba(18, 21, 28, 0.08);
+  --border-strong: rgba(18, 21, 28, 0.16);
+  --border-dark: rgba(255, 255, 255, 0.12);
+
+  --shadow-sm: 0 2px 10px rgba(13, 15, 18, 0.05);
+  --shadow-md: 0 12px 32px -8px rgba(13, 15, 18, 0.1);
+  --shadow-lg: 0 24px 54px -14px rgba(13, 15, 18, 0.18);
+  --shadow-gold: 0 10px 26px -6px rgba(200, 146, 58, 0.48);
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 24px;
+  --r-pill: 999px;
+
+  --container: 1240px;
+  --header-h: 78px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-gallery);
+  color: var(--ink);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 3.2vw, 2.5rem);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   Typography
+   ========================================================================== */
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+h1 {
+  font-size: clamp(2.55rem, 5vw, 4.4rem);
+}
+
+h2 {
+  font-size: clamp(1.95rem, 3.3vw, 2.9rem);
+}
+
+h3 {
+  font-size: clamp(1.2rem, 1.8vw, 1.5rem);
+  line-height: 1.24;
+}
+
+.lead {
+  font-size: 1.06rem;
+  color: var(--ink-muted);
+  max-width: 58ch;
+  margin-top: 0.85rem;
+  line-height: 1.65;
+}
+
+/* ==========================================================================
+   Sculpted Tactile Buttons
+   ========================================================================== */
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.85rem 1.55rem;
+  border-radius: var(--r-pill);
+  font-size: 0.94rem;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  white-space: nowrap;
+  overflow: hidden;
+  transition: transform 0.22s var(--ease), box-shadow 0.25s var(--ease), background 0.25s var(--ease), border-color 0.25s var(--ease), color 0.2s var(--ease);
+}
+
+.btn svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  transition: transform 0.25s var(--ease);
+}
+
+.btn:hover svg.icon-shift {
+  transform: translateX(3px);
+}
+
+.btn:active {
+  transform: translateY(0) scale(0.975) !important;
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #E2B157 0%, #C48A2D 58%, #AE751E 100%);
+  color: #111318;
+  box-shadow: var(--shadow-gold), inset 0 1px 0 rgba(255, 255, 255, 0.42);
+}
+
+.btn-gold::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.36) 50%, transparent 75%);
+  transform: translateX(-120%);
+  transition: transform 0.6s var(--ease);
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px -6px rgba(200, 146, 58, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.btn-gold:hover::before {
+  transform: translateX(120%);
+}
+
+.btn-dark {
+  background: linear-gradient(180deg, #212630 0%, #11141B 100%);
+  color: #FFFFFF;
+  box-shadow: 0 8px 20px -6px rgba(13, 15, 18, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.btn-dark:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(180deg, #2A303D 0%, #151922 100%);
+  box-shadow: 0 12px 26px -6px rgba(13, 15, 18, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.btn-glass {
+  background: rgba(255, 255, 255, 0.09);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  backdrop-filter: blur(12px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.btn-glass:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.17);
+  border-color: rgba(255, 255, 255, 0.42);
+}
+
+.btn-surface {
+  background: #FFFFFF;
+  color: var(--ink);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-surface:hover {
+  transform: translateY(-2px);
+  border-color: var(--ink);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-wa {
+  background: linear-gradient(135deg, #24BA62 0%, #178B47 100%);
+  color: #FFFFFF;
+  box-shadow: 0 8px 22px -6px rgba(27, 154, 78, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+.btn-wa:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -6px rgba(27, 154, 78, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.btn-sm {
+  padding: 0.6rem 1.15rem;
+  font-size: 0.86rem;
+}
+
+.btn-remove {
+  background: #FEF2F2;
+  color: #B91C1C;
+  border: 1px solid #FECACA;
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-remove:hover {
+  transform: translateY(-2px);
+  background: #FEE2E2;
+  border-color: #F87171;
+}
+
+.btn-icon {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 50%;
+}
+
+/* ==========================================================================
+   Sticky Header with Two Separated Pill Navigation Bars
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: var(--header-h);
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border-light);
+  transition: box-shadow 0.25s var(--ease);
+}
+
+.site-header.scrolled {
+  box-shadow: 0 6px 24px rgba(13, 15, 18, 0.07);
+}
+
+.header-inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  flex-shrink: 0;
+}
+
+.brand-logo {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-light);
+  padding: 3px;
+  box-shadow: var(--shadow-sm);
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.brand-name {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.brand-sub {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
+.nav-cluster {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+}
+
+.nav-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.28rem;
+  border-radius: var(--r-pill);
+  background: var(--bg-soft);
+  border: 1px solid var(--border-light);
+}
+
+.nav-bar a {
+  padding: 0.44rem 0.9rem;
+  border-radius: var(--r-pill);
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  transition: background 0.2s var(--ease), color 0.2s var(--ease), box-shadow 0.2s var(--ease);
+}
+
+.nav-bar a:hover,
+.nav-bar a.active {
+  background: #FFFFFF;
+  color: var(--ink);
+  box-shadow: 0 2px 8px rgba(13, 15, 18, 0.08);
+}
+
+.nav-bar a.active {
+  font-weight: 600;
+}
+
+/* Second Separated Bar — Flagship Offerings (Catalogue & Newspaper Ads) */
+.nav-bar-offerings {
+  background: rgba(200, 146, 58, 0.11);
+  border-color: rgba(200, 146, 58, 0.28);
+}
+
+.nav-bar-offerings a {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.nav-bar-offerings a:hover {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.nav-bar-offerings a.active {
+  background: var(--ink);
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(13, 15, 18, 0.2);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-shrink: 0;
+}
+
+.enquiry-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.52rem 0.95rem;
+  border-radius: var(--r-pill);
+  background: #FFFFFF;
+  border: 1px solid var(--border-strong);
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ink);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s var(--ease), border-color 0.2s, box-shadow 0.2s;
+}
+
+.enquiry-pill:hover {
+  transform: translateY(-1px);
+  border-color: var(--ink);
+  box-shadow: var(--shadow-md);
+}
+
+.enquiry-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding-inline: 6px;
+  border-radius: var(--r-pill);
+  background: var(--bg-soft);
+  color: var(--ink);
+  font-size: 0.76rem;
+  font-weight: 700;
+  transition: background 0.2s, color 0.2s;
+}
+
+.enquiry-badge.active {
+  background: linear-gradient(135deg, #E2B157 0%, #B87E22 100%);
+  color: #111318;
+}
+
+.mobile-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  background: #FFFFFF;
+  color: var(--ink);
+}
+
+.mobile-menu {
+  display: none;
+  position: fixed;
+  inset: var(--header-h) 0 0 0;
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(18px);
+  z-index: 49;
+  padding: 1.5rem;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.mobile-menu.open {
+  display: flex;
+}
+
+.mobile-menu a {
+  padding: 0.95rem 1rem;
+  border-radius: var(--r-sm);
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.mobile-menu a:hover,
+.mobile-menu a.active {
+  background: var(--bg-soft);
+}
+
+/* ==========================================================================
+   Hero & Subpage Studio Banner
+   ========================================================================== */
+.hero {
+  position: relative;
+  background:
+    radial-gradient(ellipse 65% 60% at 76% 42%, rgba(214, 162, 72, 0.2) 0%, transparent 66%),
+    radial-gradient(ellipse 45% 40% at 12% 85%, rgba(214, 162, 72, 0.08) 0%, transparent 60%),
+    linear-gradient(180deg, #0D0F12 0%, #131720 100%);
+  color: #FFFFFF;
+  overflow: hidden;
+}
+
+.page-hero {
+  position: relative;
+  background:
+    radial-gradient(ellipse 60% 80% at 82% 35%, rgba(214, 162, 72, 0.18) 0%, transparent 65%),
+    linear-gradient(180deg, #0D0F12 0%, #141923 100%);
+  color: #FFFFFF;
+  padding-block: clamp(3rem, 5.5vw, 4.75rem);
+}
+
+.page-hero h1 {
+  color: #FFFFFF;
+  font-size: clamp(2.2rem, 4.2vw, 3.6rem);
+  max-width: 18ch;
+}
+
+.page-hero .lead {
+  color: var(--ink-light);
+  max-width: 58ch;
+}
+
+.breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.84rem;
+  color: rgba(255, 255, 255, 0.64);
+  margin-bottom: 1.15rem;
+}
+
+.breadcrumb a:hover {
+  color: var(--gold-bright);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: clamp(2.25rem, 4.5vw, 4.5rem);
+  align-items: center;
+  padding-block: clamp(3.5rem, 6.5vw, 6rem);
+}
+
+.hero-location-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.9rem 0.4rem 0.6rem;
+  border-radius: var(--r-pill);
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.88);
+  margin-bottom: 1.5rem;
+}
+
+.live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gold-bright);
+  box-shadow: 0 0 0 4px rgba(229, 184, 99, 0.22);
+}
+
+.hero h1 {
+  color: #FFFFFF;
+  max-width: 13ch;
+}
+
+.hero-desc {
+  margin-top: 1.35rem;
+  font-size: 1.12rem;
+  color: var(--ink-light);
+  max-width: 48ch;
+  line-height: 1.65;
+}
+
+.hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem;
+  margin-top: 2.15rem;
+}
+
+.hero-metrics {
+  margin-top: 3rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--border-dark);
+}
+
+.metric strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 600;
+  color: var(--gold-bright);
+  line-height: 1.15;
+}
+
+.metric span {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.83rem;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.hero-stage {
+  position: relative;
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  aspect-ratio: 4 / 4.35;
+  border: 1px solid rgba(229, 184, 99, 0.28);
+  box-shadow: 0 32px 70px -18px rgba(0, 0, 0, 0.65);
+  background: #141820;
+}
+
+.hero-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s var(--ease);
+}
+
+.hero-stage:hover img {
+  transform: scale(1.03);
+}
+
+.hero-floating-card {
+  position: absolute;
+  left: 1.1rem;
+  right: 1.1rem;
+  bottom: 1.1rem;
+  padding: 1rem 1.15rem;
+  border-radius: var(--r-md);
+  background: rgba(15, 18, 24, 0.8);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.hero-floating-card strong {
+  display: block;
+  font-size: 0.92rem;
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.hero-floating-card span {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/* ==========================================================================
+   Marquee Strip
+   ========================================================================== */
+.trust-marquee {
+  background: #FFFFFF;
+  border-bottom: 1px solid var(--border-light);
+  padding-block: 1.05rem;
+  overflow: hidden;
+}
+
+.marquee-track {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  width: max-content;
+  animation: marqueeScroll 34s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+.marquee-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.marquee-item .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+@keyframes marqueeScroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* ==========================================================================
+   Sections & Layout Primitives
+   ========================================================================== */
+.section {
+  padding-block: clamp(4rem, 7vw, 6.25rem);
+}
+
+.section-white {
+  background: #FFFFFF;
+  border-block: 1px solid var(--border-light);
+}
+
+.section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-bottom: clamp(2rem, 3.8vw, 3rem);
+}
+
+/* Bento Services */
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1.35rem;
+}
+
+.bento-card {
+  position: relative;
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  min-height: 330px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: #14171D;
+  box-shadow: var(--shadow-md);
+  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease);
+}
+
+.bento-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.bento-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s var(--ease);
+}
+
+.bento-card:hover img {
+  transform: scale(1.05);
+}
+
+.bento-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(13, 15, 18, 0.08) 20%, rgba(13, 15, 18, 0.86) 100%);
+}
+
+.bento-content {
+  position: relative;
+  z-index: 2;
+  padding: 1.75rem;
+  color: #FFFFFF;
+}
+
+.bento-content h3 {
+  color: #FFFFFF;
+  font-size: 1.55rem;
+}
+
+.bento-content p {
+  margin-top: 0.45rem;
+  font-size: 0.94rem;
+  color: rgba(255, 255, 255, 0.82);
+  max-width: 42ch;
+}
+
+.bento-content .btn {
+  margin-top: 1.15rem;
+}
+
+.bento-content .btn-glass {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.34);
+}
+
+.span-7 { grid-column: span 7; }
+.span-5 { grid-column: span 5; }
+.span-6 { grid-column: span 6; }
+
+/* Newspaper Spotlight Banner */
+.media-desk {
+  margin-top: 1.5rem;
+  border-radius: var(--r-lg);
+  background:
+    radial-gradient(ellipse 60% 90% at 90% 50%, rgba(214, 162, 72, 0.16), transparent 65%),
+    linear-gradient(135deg, #10131A 0%, #191E2A 100%);
+  color: #FFFFFF;
+  padding: clamp(1.85rem, 3.5vw, 3rem);
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 2.25rem;
+  align-items: center;
+  box-shadow: var(--shadow-lg);
+}
+
+.media-desk h3 {
+  color: #FFFFFF;
+  font-size: clamp(1.6rem, 2.5vw, 2.15rem);
+}
+
+.media-desk p {
+  margin-top: 0.7rem;
+  color: var(--ink-light);
+  max-width: 50ch;
+}
+
+.paper-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.paper-tag {
+  padding: 0.46rem 0.85rem;
+  border-radius: var(--r-pill);
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 0.83rem;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* ==========================================================================
+   Catalogue Controls & Product Cards
+   ========================================================================== */
+.catalogue-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+  padding: 1.1rem 1.25rem;
+  background: #FFFFFF;
+  border-radius: var(--r-md);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
+}
+
+.search-box {
+  position: relative;
+  flex: 1 1 260px;
+  max-width: 380px;
+}
+
+.search-box svg {
+  position: absolute;
+  left: 0.95rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 17px;
+  height: 17px;
+  color: var(--ink-muted);
+  pointer-events: none;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 0.68rem 1rem 0.68rem 2.65rem;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-gallery);
+  font-size: 0.92rem;
+}
+
+.search-box input:focus {
+  outline: none;
+  background: #FFFFFF;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 4px rgba(200, 146, 58, 0.14);
+}
+
+.segmented-filter {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  padding: 0.3rem;
+  border-radius: var(--r-pill);
+  background: var(--bg-soft);
+  border: 1px solid var(--border-light);
+}
+
+.seg-btn {
+  padding: 0.48rem 1rem;
+  border-radius: var(--r-pill);
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  transition: all 0.2s var(--ease);
+}
+
+.seg-btn:hover {
+  color: var(--ink);
+}
+
+.seg-btn.active {
+  background: var(--ink);
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(13, 15, 18, 0.18);
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.product-card {
+  background: var(--bg-surface);
+  border-radius: var(--r-md);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease), border-color 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(200, 146, 58, 0.38);
+}
+
+.product-stage {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background: #FFFFFF;
+  border-bottom: 1px solid var(--border-light);
+  padding: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-stage img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  transition: transform 0.45s var(--ease);
+}
+
+.product-card:hover .product-stage img {
+  transform: scale(1.06);
+}
+
+.sku-pill {
+  position: absolute;
+  top: 0.85rem;
+  left: 0.85rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--r-pill);
+  background: var(--bg-gallery);
+  border: 1px solid var(--border-light);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.product-info {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.product-type {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
+.product-name {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-top: 0.15rem;
+}
+
+.size-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.9rem;
+}
+
+.size-chip {
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--border-strong);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  background: #FFFFFF;
+  transition: all 0.18s var(--ease);
+}
+
+.size-chip:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.size-chip.active {
+  background: var(--gold-soft);
+  border-color: var(--gold);
+  color: var(--gold-deep);
+}
+
+.price-line {
+  margin-top: 0.9rem;
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+}
+
+.price-line strong {
+  font-size: 1.02rem;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.card-actions {
+  margin-top: auto;
+  padding-top: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.card-actions .btn-dark {
+  flex: 1;
+}
+
+/* ==========================================================================
+   Interactive Newspaper Directory Cards (newspaper-advertising.html)
+   ========================================================================== */
+.papers-directory-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.paper-card {
+  text-align: left;
+  background: #FFFFFF;
+  border: 1.5px solid var(--border-light);
+  border-radius: var(--r-md);
+  padding: 1.15rem 1.25rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  transition: transform 0.2s var(--ease), border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.paper-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--ink);
+  box-shadow: var(--shadow-md);
+}
+
+.paper-card.selected {
+  background: #FFFBF2;
+  border-color: var(--gold);
+  box-shadow: 0 8px 24px -8px rgba(200, 146, 58, 0.35);
+}
+
+.paper-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.paper-card strong {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  color: var(--ink);
+}
+
+.paper-lang-pill {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--r-pill);
+  background: var(--bg-soft);
+  color: var(--ink-muted);
+}
+
+.paper-card.selected .paper-lang-pill {
+  background: linear-gradient(135deg, #E2B157 0%, #C48A2D 100%);
+  color: #111318;
+}
+
+.paper-card span.paper-reach {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.selected-papers-bar {
+  margin-top: 1.5rem;
+  padding: 1rem 1.25rem;
+  border-radius: var(--r-md);
+  background: var(--bg-obsidian);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ==========================================================================
+   Order Estimate Workbench & Forms
+   ========================================================================== */
+.estimator-wrap,
+.contact-split {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(1.5rem, 3vw, 2.75rem);
+  align-items: start;
+}
+
+.panel-card {
+  background: #FFFFFF;
+  border-radius: var(--r-lg);
+  border: 1px solid var(--border-light);
+  padding: clamp(1.6rem, 3vw, 2.4rem);
+  box-shadow: var(--shadow-md);
+}
+
+.field {
+  margin-bottom: 1.35rem;
+}
+
+.field:last-of-type {
+  margin-bottom: 0;
+}
+
+.field label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 0.45rem;
+}
+
+.control {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-gallery);
+  font-size: 0.95rem;
+  color: var(--ink);
+  transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
+}
+
+.control:focus {
+  outline: none;
+  background: #FFFFFF;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 4px rgba(200, 146, 58, 0.14);
+}
+
+.row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.qty-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-pill);
+  background: var(--bg-gallery);
+  padding: 0.2rem;
+}
+
+.stepper button {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--ink);
+  background: #FFFFFF;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.15s, background 0.15s;
+}
+
+.stepper button:hover {
+  background: var(--ink);
+  color: #FFFFFF;
+}
+
+.stepper input {
+  width: 68px;
+  text-align: center;
+  border: none;
+  background: transparent;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.stepper input:focus {
+  outline: none;
+}
+
+.preset-pills {
+  display: flex;
+  gap: 0.4rem;
+  margin-left: auto;
+}
+
+.preset-pill {
+  padding: 0.42rem 0.78rem;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--border-strong);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  background: #FFFFFF;
+  transition: all 0.18s;
+}
+
+.preset-pill:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+  transform: translateY(-1px);
+}
+
+/* Receipt Card */
+.receipt-card {
+  border-radius: var(--r-lg);
+  background:
+    radial-gradient(ellipse 70% 55% at 88% 12%, rgba(229, 184, 99, 0.18), transparent 62%),
+    linear-gradient(160deg, #11141C 0%, #191E2A 100%);
+  color: #FFFFFF;
+  padding: clamp(1.65rem, 3vw, 2.4rem);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(229, 184, 99, 0.22);
+}
+
+.receipt-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.receipt-top h3 {
+  color: #FFFFFF;
+}
+
+.receipt-tag {
+  padding: 0.3rem 0.75rem;
+  border-radius: var(--r-pill);
+  background: rgba(229, 184, 99, 0.16);
+  color: var(--gold-bright);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.receipt-lines {
+  margin-top: 1.25rem;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.receipt-line {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.receipt-line strong {
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.receipt-total {
+  margin-top: 1.3rem;
+  padding-top: 1.3rem;
+  border-top: 1px solid var(--border-dark);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.receipt-total strong {
+  font-family: var(--font-display);
+  font-size: 2.15rem;
+  color: var(--gold-bright);
+  line-height: 1;
+}
+
+.delivery-box {
+  margin-top: 1.35rem;
+  padding: 0.95rem 1.1rem;
+  border-radius: var(--r-sm);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.84rem;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.progress-bar {
+  height: 6px;
+  border-radius: var(--r-pill);
+  background: rgba(255, 255, 255, 0.12);
+  margin-top: 0.6rem;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: var(--r-pill);
+  background: linear-gradient(90deg, #D9A74A, #F0CB7B);
+  transition: width 0.35s var(--ease);
+}
+
+.receipt-btns {
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.7rem;
+}
+
+.receipt-fine {
+  margin-top: 1rem;
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.56);
+}
+
+/* ==========================================================================
+   Process, Work Mosaic, Clients, Showroom
+   ========================================================================== */
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.35rem;
+}
+
+.step-card {
+  background: var(--bg-gallery);
+  border: 1px solid var(--border-light);
+  border-radius: var(--r-md);
+  padding: 1.6rem;
+  transition: transform 0.25s var(--ease), border-color 0.25s, background 0.25s, box-shadow 0.25s;
+}
+
+.step-card:hover {
+  transform: translateY(-4px);
+  background: #FFFFFF;
+  border-color: rgba(200, 146, 58, 0.45);
+  box-shadow: var(--shadow-md);
+}
+
+.step-badge {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #E2B157 0%, #B87E22 100%);
+  color: #111318;
+  font-weight: 700;
+  font-size: 0.92rem;
+  margin-bottom: 1.1rem;
+  box-shadow: 0 6px 16px -4px rgba(200, 146, 58, 0.45);
+}
+
+.step-card p {
+  margin-top: 0.55rem;
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+}
+
+.mosaic-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.work-tile {
+  position: relative;
+  border-radius: var(--r-md);
+  overflow: hidden;
+  min-height: 270px;
+  cursor: pointer;
+  background: #14171D;
+  box-shadow: var(--shadow-sm);
+}
+
+.work-tile.wide { grid-column: span 6; min-height: 320px; }
+.work-tile.third { grid-column: span 4; }
+
+.work-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s var(--ease);
+}
+
+.work-tile:hover img {
+  transform: scale(1.06);
+}
+
+.work-overlay {
+  position: absolute;
+  inset-inline: 0.85rem;
+  bottom: 0.85rem;
+  padding: 0.75rem 1rem;
+  border-radius: var(--r-sm);
+  background: rgba(13, 15, 18, 0.74);
+  backdrop-filter: blur(10px);
+  color: #FFFFFF;
+  font-size: 0.86rem;
+  font-weight: 500;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: clamp(2rem, 4.5vw, 4.5rem);
+  align-items: start;
+}
+
+.badge-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 1.5rem;
+}
+
+.trust-pill {
+  padding: 0.5rem 1rem;
+  border-radius: var(--r-pill);
+  background: var(--gold-soft);
+  border: 1px solid rgba(200, 146, 58, 0.3);
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.sector-chips {
+  margin-top: 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.sector-chip {
+  padding: 0.42rem 0.9rem;
+  border-radius: var(--r-pill);
+  background: var(--bg-soft);
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+
+.reasons-stack {
+  display: grid;
+  gap: 1rem;
+}
+
+.reason-card {
+  padding: 1.35rem 1.5rem;
+  border-radius: var(--r-md);
+  background: var(--bg-gallery);
+  border: 1px solid var(--border-light);
+  transition: transform 0.25s var(--ease), background 0.25s, box-shadow 0.25s;
+}
+
+.reason-card:hover {
+  transform: translateX(4px);
+  background: #FFFFFF;
+  box-shadow: var(--shadow-md);
+}
+
+.reason-card h3 { font-size: 1.18rem; }
+.reason-card p { margin-top: 0.35rem; font-size: 0.92rem; color: var(--ink-muted); }
+
+.showroom-box {
+  background: #FFFFFF;
+  border-radius: var(--r-lg);
+  border: 1px solid var(--border-light);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.map-embed {
+  width: 100%;
+  height: 290px;
+  border: 0;
+  display: block;
+}
+
+.showroom-info {
+  padding: 1.65rem;
+}
+
+.contact-rows {
+  margin-top: 1.1rem;
+  display: grid;
+  gap: 0.75rem;
+  font-size: 0.94rem;
+  color: var(--ink-muted);
+}
+
+.contact-rows strong { color: var(--ink); }
+.contact-rows a { color: var(--ink); font-weight: 600; }
+.contact-rows a:hover { color: var(--gold-deep); }
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.site-footer {
+  background: var(--bg-obsidian);
+  color: rgba(255, 255, 255, 0.74);
+  padding-top: 4.5rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr 1fr 1.2fr;
+  gap: 2.5rem;
+  padding-bottom: 3.25rem;
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.footer-col h4 {
+  color: #FFFFFF;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.footer-col ul {
+  list-style: none;
+  display: grid;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+}
+
+.footer-col a:hover {
+  color: var(--gold-bright);
+}
+
+.footer-bar {
+  padding-block: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 0.84rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* ==========================================================================
+   Drawer, Lightbox & Toast
+   ========================================================================== */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(13, 15, 18, 0.56);
+  backdrop-filter: blur(4px);
+  z-index: 70;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s var(--ease);
+}
+
+.backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.drawer {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  background: var(--bg-gallery);
+  z-index: 75;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(16px) scale(0.99);
+  transition: opacity 0.28s var(--ease), transform 0.32s var(--ease);
+  display: flex;
+  flex-direction: column;
+}
+
+.drawer.open {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0) scale(1);
+}
+
+.drawer-head {
+  padding: 1.25rem clamp(1.25rem, 4vw, 3rem);
+  background: #FFFFFF;
+  border-bottom: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.drawer-list {
+  padding: clamp(1.5rem, 3vw, 2.5rem) clamp(1.25rem, 4vw, 3rem);
+  flex: 1;
+  overflow-y: auto;
+  width: 100%;
+  max-width: 1020px;
+  margin-inline: auto;
+}
+
+.enquiry-intro {
+  margin-bottom: 1.5rem;
+}
+
+.enquiry-intro h2 {
+  font-size: clamp(1.75rem, 3vw, 2.4rem);
+}
+
+.enquiry-intro p {
+  margin-top: 0.45rem;
+  font-size: 0.96rem;
+  color: var(--ink-muted);
+  max-width: 62ch;
+}
+
+.drawer-item {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 1.25rem;
+  padding: 1.25rem 1.4rem;
+  margin-bottom: 1rem;
+  background: #FFFFFF;
+  border: 1px solid var(--border-light);
+  border-radius: var(--r-md);
+  box-shadow: var(--shadow-sm);
+  align-items: start;
+}
+
+.drawer-item img {
+  width: 92px;
+  height: 92px;
+  object-fit: contain;
+  background: #FFFFFF;
+  border-radius: var(--r-sm);
+  padding: 6px;
+  border: 1px solid var(--border-light);
+}
+
+.drawer-item-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.drawer-item-meta strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--ink);
+}
+
+.drawer-item-meta .item-sub {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.item-fields-grid {
+  margin-top: 0.95rem;
+  display: grid;
+  grid-template-columns: 120px 150px 1fr;
+  gap: 0.85rem;
+  align-items: end;
+}
+
+.item-field label {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  margin-bottom: 0.35rem;
+}
+
+.item-field .control {
+  padding: 0.58rem 0.8rem;
+  font-size: 0.88rem;
+}
+
+.enquiry-details-card {
+  margin-top: 1.75rem;
+  background: #FFFFFF;
+  border: 1px solid var(--border-light);
+  border-radius: var(--r-lg);
+  padding: clamp(1.4rem, 3vw, 2rem);
+  box-shadow: var(--shadow-sm);
+}
+
+.enquiry-summary-box {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-light);
+}
+
+.enquiry-summary-list {
+  margin-top: 0.65rem;
+  list-style: none;
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+.enquiry-summary-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.enquiry-review-box {
+  margin-top: 1.35rem;
+  padding: 1.25rem 1.4rem;
+  border-radius: var(--r-md);
+  background: linear-gradient(160deg, #11141C 0%, #191E2A 100%);
+  color: #FFFFFF;
+  border: 1px solid rgba(229, 184, 99, 0.3);
+}
+
+.enquiry-error {
+  margin-top: 0.85rem;
+  padding: 0.65rem 0.95rem;
+  border-radius: var(--r-sm);
+  background: #FEF2F2;
+  color: #B91C1C;
+  border: 1px solid #FECACA;
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+@media (max-width: 720px) {
+  .drawer-item {
+    grid-template-columns: 1fr;
+  }
+  .item-fields-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.drawer-foot {
+  padding: 1.25rem clamp(1.25rem, 4vw, 3rem);
+  border-top: 1px solid var(--border-light);
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+  box-shadow: 0 -6px 24px rgba(13, 15, 18, 0.05);
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: rgba(13, 15, 18, 0.92);
+  backdrop-filter: blur(8px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.lightbox.open {
+  display: flex;
+}
+
+.lightbox-box {
+  max-width: 920px;
+  width: 100%;
+}
+
+.lightbox-box img {
+  width: 100%;
+  max-height: 76vh;
+  object-fit: contain;
+  border-radius: var(--r-md);
+}
+
+.lightbox-foot {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #FFFFFF;
+}
+
+.toast {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%) translateY(18px);
+  background: var(--bg-obsidian);
+  color: #FFFFFF;
+  padding: 0.78rem 1.35rem;
+  border-radius: var(--r-pill);
+  font-size: 0.88rem;
+  font-weight: 500;
+  z-index: 65;
+  opacity: 0;
+  pointer-events: none;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
+  border: 1px solid rgba(229, 184, 99, 0.32);
+  transition: opacity 0.22s, transform 0.22s var(--ease);
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+.hero-anim { animation: heroRise 0.75s var(--ease) both; }
+.hero-anim-delay { animation: heroRise 0.85s 0.12s var(--ease) both; }
+
+@keyframes heroRise {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==========================================================================
+   Responsive Breakpoints
+   ========================================================================== */
+@media (max-width: 1080px) {
+  .products-grid,
+  .steps-grid,
+  .papers-directory-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1120px) {
+  .nav-cluster { display: none; }
+  .mobile-toggle { display: inline-flex; }
+}
+
+@media (max-width: 920px) {
+  .hero-grid,
+  .media-desk,
+  .estimator-wrap,
+  .why-grid,
+  .contact-split {
+    grid-template-columns: 1fr;
+  }
+  .span-7, .span-5, .span-6,
+  .work-tile.wide, .work-tile.third {
+    grid-column: span 12;
+  }
+  .hero-stage { aspect-ratio: 16 / 11; }
+}
+
+@media (max-width: 640px) {
+  .products-grid,
+  .steps-grid,
+  .papers-directory-grid,
+  .row-2,
+  .receipt-btns,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-metrics { grid-template-columns: 1fr; }
+  .header-actions .btn-gold { display: none; }
+  .preset-pills { margin-left: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Glass Header with Two Separate Pill Bars -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Impact Advertising Agency Home">
+        <img src="https://impactadvertisingagency.store/__l5e/assets-v1/ac97f162-316b-4c20-a8d1-d8af86ab9fea/impact-official-logo.jpeg" alt="Impact Advertising Agency" class="brand-logo" width="42" height="42" />
+        <span class="brand-text">
+          <span class="brand-name">Impact Advertising</span>
+          <span class="brand-sub">Jhajjar · Since 2010</span>
+        </span>
+      </a>
+
+      <div class="nav-cluster">
+        <!-- Bar 1: Home, Our Work, Contact -->
+        <nav class="nav-bar" aria-label="Site Navigation">
+          <a href="index.html" class="active">Home</a>
+          <a href="index.html#work">Our Work</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
+
+        <!-- Bar 2: Catalogue & Newspaper Ads (Separated by gap) -->
+        <nav class="nav-bar nav-bar-offerings" aria-label="Offerings Navigation">
+          <a href="catalogue.html">Catalogue</a>
+          <a href="newspaper-advertising.html">Newspaper Ads</a>
+        </nav>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" class="enquiry-pill" id="openDrawerBtn" aria-label="Open My Enquiry">
+          <span>Enquiry</span>
+          <span class="enquiry-badge tabular" id="enquiryBadge">0</span>
+        </button>
+        <a href="index.html#contact" class="btn btn-gold btn-sm">
+          <span>Get a Quote</span>
+          <svg class="icon-shift" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" class="active">Home</a>
+    <a href="catalogue.html">Catalogue &amp; Order Estimate</a>
+    <a href="newspaper-advertising.html">Newspaper Advertising</a>
+    <a href="index.html#work">Our Work</a>
+    <a href="index.html#contact">Contact &amp; Get a Quote</a>
+    <a href="tel:+919416085055" style="color: var(--gold-deep);">Call +91 94160 85055</a>
+  </div>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-anim">
+          <div class="hero-location-pill">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>Old Burfkhana Road, Jhajjar, Haryana</span>
+          </div>
+
+          <h1>Recognition deserves impact.</h1>
+
+          <p class="hero-desc">
+            Custom trophies, awards, mementos, corporate gifts, printing, and pan-India newspaper advertising — crafted to order and quoted directly for schools, institutions, sports events, and businesses.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="catalogue.html" class="btn btn-gold">
+              <span>Explore Catalogue</span>
+              <svg class="icon-shift" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="newspaper-advertising.html" class="btn btn-glass">Newspaper Ads</a>
+            <button type="button" class="btn btn-wa" id="heroWaBtn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.96 1.38-.5.08-1.15.11-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.17 1.4z"/></svg>
+              <span>WhatsApp</span>
+            </button>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong class="tabular">16 Years</strong>
+              <span>Serving Haryana &amp; Delhi NCR</span>
+            </div>
+            <div class="metric">
+              <strong>MyBharat</strong>
+              <span>&amp; Govt. of Haryana partner</span>
+            </div>
+            <div class="metric">
+              <strong class="tabular">25+ Dailies</strong>
+              <span>Pan-India newspaper bookings</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-anim-delay">
+          <div class="hero-stage">
+            <img src="https://impactadvertisingagency.store/assets/hero-awards-GB8oc24H.jpg" alt="Crystal and gold trophies crafted by Impact Advertising Agency" />
+            <div class="hero-floating-card">
+              <div>
+                <strong>Visit Our Jhajjar Showroom</strong>
+                <span>See finishes, plaques &amp; gift sets in person</span>
+              </div>
+              <a href="#contact" class="btn btn-gold btn-sm">Directions</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Institutional & Publication Marquee -->
+    <div class="trust-marquee" aria-label="Clients and Publications">
+      <div class="marquee-track">
+        <span class="marquee-item"><span class="dot"></span>MyBharat</span>
+        <span class="marquee-item"><span class="dot"></span>Government of Haryana</span>
+        <span class="marquee-item"><span class="dot"></span>Schools &amp; Colleges</span>
+        <span class="marquee-item"><span class="dot"></span>Sports Federations</span>
+        <span class="marquee-item"><span class="dot"></span>Corporate Recognition</span>
+        <span class="marquee-item"><span class="dot"></span>Dainik Jagran</span>
+        <span class="marquee-item"><span class="dot"></span>Dainik Bhaskar</span>
+        <span class="marquee-item"><span class="dot"></span>The Times of India</span>
+        <span class="marquee-item"><span class="dot"></span>Hindustan Times</span>
+        <span class="marquee-item"><span class="dot"></span>The Tribune</span>
+        <span class="marquee-item"><span class="dot"></span>MyBharat</span>
+        <span class="marquee-item"><span class="dot"></span>Government of Haryana</span>
+        <span class="marquee-item"><span class="dot"></span>Schools &amp; Colleges</span>
+        <span class="marquee-item"><span class="dot"></span>Sports Federations</span>
+        <span class="marquee-item"><span class="dot"></span>Corporate Recognition</span>
+        <span class="marquee-item"><span class="dot"></span>Dainik Jagran</span>
+        <span class="marquee-item"><span class="dot"></span>Dainik Bhaskar</span>
+        <span class="marquee-item"><span class="dot"></span>The Times of India</span>
+        <span class="marquee-item"><span class="dot"></span>Hindustan Times</span>
+        <span class="marquee-item"><span class="dot"></span>The Tribune</span>
+      </div>
+    </div>
+
+    <!-- Four Pillars Bento + Newspaper Spotlight -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Four pillars of the Impact offering.</h2>
+            <p class="lead">One reliable partner for recognition awards, customized gifts, corporate sets, and institutional printing.</p>
+          </div>
+          <a href="catalogue.html" class="btn btn-surface">
+            <span>Open Catalogue &amp; Estimator</span>
+            <svg class="icon-shift" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card span-7">
+            <img src="https://impactadvertisingagency.store/assets/cat-metalcup-CXk5p0nZ.jpg" alt="Metal cups and trophies" loading="lazy" />
+            <div class="bento-content">
+              <h3>Trophies &amp; Mementos</h3>
+              <p>ABS trophies, metal cups, crystal plaques, and medals crafted for annual functions, tournaments, and milestone ceremonies.</p>
+              <a href="catalogue.html?category=Trophies" class="btn btn-gold btn-sm">Browse Trophies</a>
+            </div>
+          </article>
+
+          <article class="bento-card span-5">
+            <img src="https://impactadvertisingagency.store/assets/cat-corporate-gift-BNA5DOUD.jpg" alt="Corporate gift sets" loading="lazy" />
+            <div class="bento-content">
+              <h3>Corporate Gifting</h3>
+              <p>Executive gift sets, branded bottles, diaries, and pens curated for conferences and client appreciation.</p>
+              <a href="catalogue.html?category=Corporate%20Mementos" class="btn btn-glass btn-sm">View Mementos</a>
+            </div>
+          </article>
+
+          <article class="bento-card span-6">
+            <img src="https://impactadvertisingagency.store/assets/cat-memento-DnVHLKG8.jpg" alt="Customized gifts and engraved plaques" loading="lazy" />
+            <div class="bento-content">
+              <h3>Customized Gifts</h3>
+              <p>Personalized keepsakes and engraved plaques built around your occasion, logo, and message.</p>
+              <a href="catalogue.html?category=Corporate%20Gifts" class="btn btn-glass btn-sm">Explore Custom Gifts</a>
+            </div>
+          </article>
+
+          <article class="bento-card span-6">
+            <img src="https://impactadvertisingagency.store/assets/cat-printing-C-GQjgRb.jpg" alt="Branding and printing solutions" loading="lazy" />
+            <div class="bento-content">
+              <h3>Branding &amp; Printing</h3>
+              <p>Certificates, ID cards, visiting cards, and promotional print work finished cleanly for organizations.</p>
+              <a href="catalogue.html?category=Branding%20%26%20Printing" class="btn btn-glass btn-sm">Explore Printing</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Newspaper Advertising Dedicated Page Spotlight -->
+        <div class="media-desk">
+          <div>
+            <h3>Newspaper Advertising Across India</h3>
+            <p>Book classified, display, tender, and institutional notices in 25+ leading Hindi and English dailies. Select your publications and get an official rate quote.</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.45rem;">
+              <a href="newspaper-advertising.html" class="btn btn-gold btn-sm">
+                <span>Open Newspaper Booking</span>
+                <svg class="icon-shift" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <button type="button" class="btn btn-glass btn-sm" id="mediaWaBtn">WhatsApp Media Desk</button>
+            </div>
+          </div>
+
+          <div class="paper-list" aria-label="Featured Publications">
+            <span class="paper-tag">Dainik Jagran</span>
+            <span class="paper-tag">Dainik Bhaskar</span>
+            <span class="paper-tag">Amar Ujala</span>
+            <span class="paper-tag">Hindustan</span>
+            <span class="paper-tag">Navbharat Times</span>
+            <span class="paper-tag">Punjab Kesari</span>
+            <span class="paper-tag">The Times of India</span>
+            <span class="paper-tag">Hindustan Times</span>
+            <span class="paper-tag">The Tribune</span>
+            <span class="paper-tag">+16 more dailies</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Catalogue Preview -->
+    <section class="section section-white" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Selected pieces from the catalogue.</h2>
+            <p class="lead">Popular trophies and mementos ready to customize. Open the Catalogue page for full search, all categories, and the live GST Order Estimate Calculator.</p>
+          </div>
+          <div style="display: flex; gap: 0.65rem; flex-wrap: wrap;">
+            <a href="catalogue.html#estimate" class="btn btn-surface btn-sm">Calculate Estimate</a>
+            <a href="catalogue.html" class="btn btn-dark btn-sm">
+              <span>Full Catalogue (12)</span>
+              <svg class="icon-shift" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="products-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <!-- 4-Step Process -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Four steps from idea to finished award.</h2>
+            <p class="lead">Your idea, your message, your brand — guided smoothly from inquiry to delivery.</p>
+          </div>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-badge tabular">1</span>
+            <h3>Share requirement</h3>
+            <p>Send us your occasion, quantity, model preferences, and deadline via quote form or WhatsApp.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-badge tabular">2</span>
+            <h3>Review options</h3>
+            <p>Receive curated trophy or gift recommendations, layout mockups, and a transparent quote.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-badge tabular">3</span>
+            <h3>Approve proof</h3>
+            <p>Confirm logos, wording, engraving finishes, and quantities before production starts.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-badge tabular">4</span>
+            <h3>We craft &amp; pack</h3>
+            <p>Every piece is customized, quality-checked, and packed for Jhajjar pickup or delivery.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Work Gallery -->
+    <section class="section section-white" id="work">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Made for moments that matter.</h2>
+            <p class="lead">Real awards, mementos, medals, and print pieces delivered by our studio. Tap any photo to enlarge.</p>
+          </div>
+        </div>
+
+        <div class="mosaic-grid" id="workGrid">
+          <figure class="work-tile wide" data-img="https://impactadvertisingagency.store/assets/work-1-eM7rHSIm.jpg" data-cap="Engraved acrylic and crystal corporate awards">
+            <img src="https://impactadvertisingagency.store/assets/work-1-eM7rHSIm.jpg" alt="Engraved acrylic and crystal corporate awards" loading="lazy" />
+            <figcaption class="work-overlay">Engraved acrylic &amp; crystal corporate awards</figcaption>
+          </figure>
+          <figure class="work-tile wide" data-img="https://impactadvertisingagency.store/assets/work-2-B7e6DjV4.jpg" data-cap="Trophies and medals with ribbons for school annual function">
+            <img src="https://impactadvertisingagency.store/assets/work-2-B7e6DjV4.jpg" alt="Trophies and medals for school annual function" loading="lazy" />
+            <figcaption class="work-overlay">School annual function trophies &amp; medals</figcaption>
+          </figure>
+          <figure class="work-tile third" data-img="https://impactadvertisingagency.store/assets/work-3-sNfN4Dwm.jpg" data-cap="Customized golden memento plaque">
+            <img src="https://impactadvertisingagency.store/assets/work-3-sNfN4Dwm.jpg" alt="Customized golden memento plaque" loading="lazy" />
+            <figcaption class="work-overlay">Customized golden memento plaque</figcaption>
+          </figure>
+          <figure class="work-tile third" data-img="https://impactadvertisingagency.store/assets/work-4-CBBUPaUS.jpg" data-cap="Crystal and acrylic mementos on showroom display">
+            <img src="https://impactadvertisingagency.store/assets/work-4-CBBUPaUS.jpg" alt="Showroom display of crystal mementos" loading="lazy" />
+            <figcaption class="work-overlay">Showroom crystal &amp; acrylic display</figcaption>
+          </figure>
+          <figure class="work-tile third" data-img="https://impactadvertisingagency.store/assets/work-5-CLnflvXS.jpg" data-cap="Printed certificates, ID cards and visiting cards">
+            <img src="https://impactadvertisingagency.store/assets/work-5-CLnflvXS.jpg" alt="Printed certificates and ID cards" loading="lazy" />
+            <figcaption class="work-overlay">Certificates, ID cards &amp; visiting cards</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Institutional Trust & Why Impact -->
+    <section class="section" id="clients">
+      <div class="container why-grid">
+        <div>
+          <h2>Trusted by institutions across Haryana.</h2>
+          <p class="lead">
+            For 16 years, schools, colleges, corporates, and government bodies — including MyBharat and the Government of Haryana — have relied on Impact Advertising Agency for timely, tailored orders.
+          </p>
+
+          <div class="badge-cloud">
+            <span class="trust-pill">MyBharat</span>
+            <span class="trust-pill">Government of Haryana</span>
+            <span class="trust-pill">Schools &amp; Colleges</span>
+            <span class="trust-pill">Corporate Teams</span>
+          </div>
+
+          <div class="sector-chips">
+            <span class="sector-chip">Schools</span>
+            <span class="sector-chip">Colleges &amp; Universities</span>
+            <span class="sector-chip">Corporate Companies</span>
+            <span class="sector-chip">Government Agencies</span>
+            <span class="sector-chip">Sports Organizations</span>
+            <span class="sector-chip">Event Organizers</span>
+            <span class="sector-chip">Clubs &amp; Associations</span>
+          </div>
+        </div>
+
+        <div class="reasons-stack">
+          <div class="reason-card">
+            <h3>Tailored to your event &amp; emblem</h3>
+            <p>Every trophy, plaque, and gift set is customized around your wording, logo, and ceremony tone.</p>
+          </div>
+          <div class="reason-card">
+            <h3>Wide stock ready to inspect</h3>
+            <p>Walk into our Jhajjar showroom to compare sizes, weights, and finishes before you order.</p>
+          </div>
+          <div class="reason-card">
+            <h3>Quotation-based bulk pricing</h3>
+            <p>No rigid checkout carts — every requirement is quoted manually so you get the right finish and volume rate.</p>
+          </div>
+          <div class="reason-card">
+            <h3>Design + production under one roof</h3>
+            <p>From initial concept and proofing to engraving, printing, and packing, our team handles it directly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Jhajjar Showroom -->
+    <section class="section section-white" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Let's create something worth remembering.</h2>
+            <p class="lead">Tell us what you need and our team will respond promptly with a clear quotation.</p>
+          </div>
+        </div>
+
+        <div class="contact-split">
+          <form class="panel-card" id="quoteForm">
+            <div class="row-2">
+              <div class="field">
+                <label for="qName">Your name *</label>
+                <input type="text" id="qName" class="control" required placeholder="e.g., Rajesh Sharma" />
+              </div>
+              <div class="field">
+                <label for="qPhone">Phone / WhatsApp *</label>
+                <input type="tel" id="qPhone" class="control" required placeholder="e.g., 98123 45678" />
+              </div>
+            </div>
+
+            <div class="row-2">
+              <div class="field">
+                <label for="qOrg">School / Organization</label>
+                <input type="text" id="qOrg" class="control" placeholder="Institution or company" />
+              </div>
+              <div class="field">
+                <label for="qCat">Category</label>
+                <select id="qCat" class="control">
+                  <option>Trophies &amp; Mementos</option>
+                  <option>Customized Gifts</option>
+                  <option>Corporate Gifting</option>
+                  <option>Branding &amp; Printing</option>
+                  <option>Newspaper Advertising</option>
+                  <option>Sports / School Bulk Order</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row-2">
+              <div class="field">
+                <label for="qQty">Quantity *</label>
+                <input type="number" id="qQty" class="control tabular" min="1" value="25" required />
+              </div>
+              <div class="field">
+                <label for="qDate">Required date</label>
+                <input type="date" id="qDate" class="control" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="qNotes">Customization &amp; product notes</label>
+              <textarea id="qNotes" rows="3" class="control" placeholder="Model codes, sizes, logo/engraving text, or event details..."></textarea>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.4rem;">
+              <button type="submit" class="btn btn-gold">
+                <span>Send Quote on WhatsApp</span>
+                <svg class="icon-shift" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+              <button type="button" class="btn btn-surface" id="emailBtn">Send via Email</button>
+            </div>
+          </form>
+
+          <div class="showroom-box">
+            <iframe class="map-embed" title="Impact Advertising Agency Jhajjar Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Impact%20Advertising%20Agency%2C%20Old%20Burfkhana%20Road%2C%20Jhajjar%2C%20Haryana&output=embed"></iframe>
+            <div class="showroom-info">
+              <h3>See the products in person.</h3>
+              <div class="contact-rows">
+                <div><strong>Address:</strong> Old Burfkhana Road, Near Vodafone Store, Jhajjar, Haryana – 124103</div>
+                <div><strong>Phone:</strong> <a href="tel:+919416085055" class="tabular">9416085055</a> / <a href="tel:+918168400488" class="tabular">8168400488</a></div>
+                <div><strong>Email:</strong> <a href="mailto:impactadagency2@gmail.com">impactadagency2@gmail.com</a></div>
+              </div>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 1.35rem;">
+                <a href="https://www.google.com/maps/search/?api=1&query=Impact+Advertising+Agency+Old+Burfkhana+Road+Jhajjar+Haryana" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">Get Directions</a>
+                <a href="tel:+919416085055" class="btn btn-surface btn-sm">Call Showroom</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Unified Footer (Identical on all 3 pages) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand">
+            <img src="https://impactadvertisingagency.store/__l5e/assets-v1/ac97f162-316b-4c20-a8d1-d8af86ab9fea/impact-official-logo.jpeg" alt="Impact Advertising Agency" class="brand-logo" width="42" height="42" />
+            <span class="brand-text">
+              <span class="brand-name" style="color: #FFFFFF;">Impact Advertising Agency</span>
+              <span class="brand-sub" style="color: var(--gold-bright);">Brand It. Gift It. Impact It.</span>
+            </span>
+          </div>
+          <p style="margin-top: 1rem; font-size: 0.92rem; max-width: 34ch;">
+            Trophies, awards, mementos, corporate gifts, customized printing, and national newspaper advertising in Jhajjar, Haryana.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Site</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#work">Our Work</a></li>
+            <li><a href="index.html#contact">Contact &amp; Showroom</a></li>
+            <li><a href="catalogue.html">Catalogue &amp; Estimate</a></li>
+            <li><a href="newspaper-advertising.html">Newspaper Advertising</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Catalogue Categories</h4>
+          <ul>
+            <li><a href="catalogue.html?category=Trophies">Trophies &amp; Mementos</a></li>
+            <li><a href="catalogue.html?category=Corporate%20Mementos">Corporate Mementos</a></li>
+            <li><a href="catalogue.html?category=Medals">Sports Medals</a></li>
+            <li><a href="catalogue.html?category=Corporate%20Gifts">Corporate Gifts</a></li>
+            <li><a href="catalogue.html?category=Branding%20%26%20Printing">Branding &amp; Printing</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+919416085055" class="tabular">+91 94160 85055</a></li>
+            <li><a href="tel:+918168400488" class="tabular">+91 81684 00488</a></li>
+            <li><a href="mailto:impactadagency2@gmail.com">impactadagency2@gmail.com</a></li>
+            <li>Old Burfkhana Road, Jhajjar, Haryana – 124103</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bar">
+        <span>&copy; 2026 Impact Advertising Agency. All rights reserved.</span>
+        <span>Jhajjar, Haryana</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Unified Enquiry Drawer -->
+  <div class="backdrop" id="backdrop"></div>
+  <aside class="drawer" id="drawer" aria-label="My Enquiry List">
+    <div class="drawer-head">
+      <h3>My Enquiry List</h3>
+      <button type="button" id="closeDrawerBtn" class="btn btn-surface btn-sm" aria-label="Close Enquiry List">Close &times;</button>
+    </div>
+    <div class="drawer-list" id="drawerList"></div>
+    <div class="drawer-foot">
+      <button type="button" class="btn btn-wa" id="drawerWaBtn">Send Enquiry on WhatsApp</button>
+      <button type="button" class="btn btn-surface" id="drawerCopyBtn">Go to Quote Form</button>
+    </div>
+  </aside>
+
+  <!-- Gallery Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Work Preview">
+    <div class="lightbox-box">
+      <img id="lbImg" src="" alt="" />
+      <div class="lightbox-foot">
+        <span id="lbCap"></span>
+        <button type="button" class="btn btn-glass btn-sm" id="lbClose">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+/* ==========================================================================
+   Impact Advertising Agency — Shared Data, Enquiry Drawer & Utilities
+   ========================================================================== */
+window.IMPACT = (function () {
+  const WA_PHONE = '919416085055';
+  const STORAGE_KEY = 'impact_enquiry_v2';
+
+  const PRODUCTS = [
+    {
+      id: 'abs-102', code: 'ABS 102', name: 'ABS Trophy 102', category: 'Trophies', pillar: 'Trophies & Mementos',
+      desc: 'Classic gold-finish ABS trophy ideal for school annual functions and cultural awards.',
+      image: 'https://impactadvertisingagency.store/__l5e/assets-v1/cc36edfd-e8a8-4999-893e-dc3699dfbae6/abs-102-clarity.webp',
+      sizes: [{ label: '12"', price: 188 }, { label: '10"', price: 158 }, { label: '8"', price: 132 }]
+    },
+    {
+      id: 'abs-108', code: 'ABS 108', name: 'ABS Trophy 108', category: 'Trophies', pillar: 'Trophies & Mementos',
+      desc: 'Grand centerpiece championship trophy designed for major institutional and sports events.',
+      image: 'https://impactadvertisingagency.store/__l5e/assets-v1/698c0ab5-f204-445d-bc6b-3e48e8c6d1bf/abs-108-clarity.webp',
+      sizes: [{ label: '65"', price: null }]
+    },
+    {
+      id: 'j-1008', code: 'J 1008', name: 'ABS Trophy J 1008', category: 'Trophies', pillar: 'Trophies & Mementos',
+      desc: 'Tall presentation trophy available in 3 tiered podium sizes for 1st, 2nd, and 3rd place.',
+      image: 'https://impactadvertisingagency.store/__l5e/assets-v1/08e7bc36-b597-4d87-8285-d680ad003f07/j-1008-clarity.webp',
+      sizes: [{ label: '27"', price: 620 }, { label: '23"', price: 510 }, { label: '18"', price: 390 }]
+    },
+    {
+      id: 'cp-115', code: 'CP 115', name: 'Corporate Memento CP 115', category: 'Corporate Mementos', pillar: 'Corporate Gifting',
+      desc: 'Executive desktop memento with generous custom engraving space for corporate feliciations.',
+      image: 'https://impactadvertisingagency.store/__l5e/assets-v1/8950dd79-7e2c-43c6-b9cb-c3b9fe31d2bb/cp-115-clarity.webp',
+      sizes: [{ label: 'Standard', price: 340 }]
+    },
+    {
+      id: 'cp-144', code: 'CP 144', name: 'Corporate Memento CP 144', category: 'Corporate Mementos', pillar: 'Corporate Gifting',
+      desc: 'Gold-plated acrylic appreciation plaque suited for chief guests, teachers, and leadership honors.',
+      image: 'https://impactadvertisingagency.store/assets/work-6-Cw6U1Srh.jpg',
+      sizes: [{ label: '13"', price: 460 }, { label: '12"', price: 410 }]
+    },
+    {
+      id: 'ec-110', code: 'EC 110', name: 'Economy Trophy EC 110', category: 'Trophies', pillar: 'Trophies & Mementos',
+      desc: 'Budget-friendly recognition trophy built for bulk school distributions and participant awards.',
+      image: 'https://impactadvertisingagency.store/__l5e/assets-v1/cb7e064a-e34e-4995-9a6a-e1e04f3a3c1d/ec-110-clarity.webp',
+      sizes: [{ label: '5.95"', price: 95 }, { label: '5.25"', price: 82 }]
+    },
+    {
+      id: 'ec-62', code: 'EC 62', name: 'Economy Trophy EC 62', category: 'Trophies', pillar: 'Trophies & Mementos',
+      desc: 'Compact gold-accent trophy tailored for inter-school competitions and club tournaments.',
+      image: 'https://impactadvertisingagency.store/__l5e/assets-v1/c881532e-a917-4bee-947a-f078a92228c7/ec-62-clarity.webp',
+      sizes: [{ label: '8.25"', price: 128 }, { label: '7.5"', price: 112 }]
+    },
+    {
+      id: 'tw-24', code: 'TW 24', name: 'Medal TW 24', category: 'Medals', pillar: 'Trophies & Mementos',
+      desc: 'Die-cast metallic sports and academic medal supplied with customizable ribbon and center emblem.',
+      image: 'https://impactadvertisingagency.store/__l5e/assets-v1/16842f20-c1f3-4ee3-b0d3-878b92806ac5/tw-24-clarity.webp',
+      sizes: [{ label: 'Standard', price: 45 }]
+    },
+    {
+      id: 'corp-set-01', code: 'CG 201', name: 'Executive Gift Set', category: 'Corporate Gifts', pillar: 'Corporate Gifting',
+      desc: 'Curated diary, metal pen, and insulated bottle gift box with custom corporate branding.',
+      image: 'https://impactadvertisingagency.store/assets/cat-corporate-gift-BNA5DOUD.jpg',
+      sizes: [{ label: '3-Piece Set', price: null }, { label: '4-Piece Set', price: null }]
+    },
+    {
+      id: 'metal-cup-01', code: 'MC 305', name: 'Championship Metal Cup', category: 'Trophies', pillar: 'Trophies & Mementos',
+      desc: 'Polished metal championship cup mounted on a weighted plinth for sports leagues.',
+      image: 'https://impactadvertisingagency.store/assets/cat-metalcup-CXk5p0nZ.jpg',
+      sizes: [{ label: '16"', price: null }, { label: '14"', price: null }, { label: '12"', price: null }]
+    },
+    {
+      id: 'custom-plaque-01', code: 'CM 109', name: 'Engraved Golden Memento', category: 'Corporate Mementos', pillar: 'Customized Gifts',
+      desc: 'Bespoke gold-foil wooden & acrylic memento plaque crafted for institutional ceremonies.',
+      image: 'https://impactadvertisingagency.store/assets/work-3-sNfN4Dwm.jpg',
+      sizes: [{ label: '10" × 8"', price: null }, { label: '8" × 6"', price: null }]
+    },
+    {
+      id: 'print-pack-01', code: 'BP 401', name: 'Certificates & ID Cards Pack', category: 'Branding & Printing', pillar: 'Branding & Printing',
+      desc: 'High-resolution printed certificates, laminated ID cards, lanyards, and visiting cards.',
+      image: 'https://impactadvertisingagency.store/assets/work-5-CLnflvXS.jpg',
+      sizes: [{ label: '100 pcs+', price: null }, { label: '500 pcs+', price: null }]
+    }
+  ];
+
+  const PUBLICATIONS = [
+    { name: 'Dainik Jagran', lang: 'Hindi', reach: 'Haryana, Delhi NCR & North India' },
+    { name: 'Dainik Bhaskar', lang: 'Hindi', reach: 'Haryana, Rajasthan, MP & Pan-India' },
+    { name: 'Amar Ujala', lang: 'Hindi', reach: 'Haryana, UP, Uttarakhand & NCR' },
+    { name: 'Hindustan', lang: 'Hindi', reach: 'Delhi NCR, UP, Bihar & Jharkhand' },
+    { name: 'Navbharat Times', lang: 'Hindi', reach: 'Delhi NCR, Mumbai & Lucknow' },
+    { name: 'Punjab Kesari', lang: 'Hindi', reach: 'Haryana, Punjab, Delhi & Himachal' },
+    { name: 'Rajasthan Patrika', lang: 'Hindi', reach: 'Rajasthan, MP & North India' },
+    { name: 'Hari Bhoomi', lang: 'Hindi', reach: 'Rohtak, Jhajjar, Haryana & NCR' },
+    { name: 'Dainik Tribune', lang: 'Hindi', reach: 'Haryana, Chandigarh & Punjab' },
+    { name: 'Jansatta', lang: 'Hindi', reach: 'Delhi NCR & North India' },
+    { name: 'Rashtriya Sahara', lang: 'Hindi', reach: 'Delhi NCR & UP' },
+    { name: 'Dainik Savera Times', lang: 'Hindi', reach: 'Haryana, Punjab & Himachal' },
+    { name: 'Prabhat Khabar', lang: 'Hindi', reach: 'Bihar, Jharkhand & West Bengal' },
+    { name: 'Nai Dunia', lang: 'Hindi', reach: 'Madhya Pradesh & Chhattisgarh' },
+    { name: 'Lokmat Samachar', lang: 'Hindi', reach: 'Maharashtra & Central India' },
+    { name: 'The Times of India', lang: 'English', reach: 'All Major Indian Metros & NCR' },
+    { name: 'Hindustan Times', lang: 'English', reach: 'Delhi NCR, Haryana, Chandigarh & Mumbai' },
+    { name: 'The Tribune', lang: 'English', reach: 'Haryana, Chandigarh, Punjab & HP' },
+    { name: 'The Indian Express', lang: 'English', reach: 'Delhi NCR & National Editions' },
+    { name: 'The Hindu', lang: 'English', reach: 'National & South India Editions' },
+    { name: 'The Economic Times', lang: 'English', reach: 'Business & Corporate National' },
+    { name: 'Deccan Herald', lang: 'English', reach: 'Karnataka & South India' },
+    { name: 'The Pioneer', lang: 'English', reach: 'Delhi NCR, Lucknow & Bhopal' },
+    { name: 'The Statesman', lang: 'English', reach: 'Delhi & Kolkata' },
+    { name: 'Financial Express', lang: 'English', reach: 'National Tenders & Financial Notices' }
+  ];
+
+  const WA_ICON_SVG = `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.96 1.38-.5.08-1.15.11-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.17 1.4z"/></svg>`;
+
+  function inr(n) {
+    return '₹' + Number(n).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+
+  function wa(msg) {
+    window.open(`https://wa.me/${WA_PHONE}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+  }
+
+  function toast(msg) {
+    const el = document.getElementById('toast');
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(window.__impactToastTimer);
+    window.__impactToastTimer = setTimeout(() => el.classList.remove('show'), 2600);
+  }
+
+  function getEnquiry() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); }
+    catch { return []; }
+  }
+
+  const listeners = [];
+
+  function onEnquiryChange(fn) {
+    listeners.push(fn);
+  }
+
+  function setEnquiry(list) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(list)); } catch {}
+    syncEnquiryUI();
+    listeners.forEach(fn => fn(list));
+  }
+
+  function isInEnquiry(id, size) {
+    return getEnquiry().some(x => x.id === id && x.size === size);
+  }
+
+  function removeEnquiryItem(id, size) {
+    const list = getEnquiry().filter(x => !(x.id === id && x.size === size));
+    setEnquiry(list);
+  }
+
+  const DETAILS_KEY = 'impact_enquiry_details_v2';
+  let reviewOpen = false;
+  let formError = '';
+
+  function getDetails() {
+    try {
+      return JSON.parse(localStorage.getItem(DETAILS_KEY) || '{}');
+    } catch { return {}; }
+  }
+
+  function saveDetails(patch) {
+    const cur = { ...getDetails(), ...patch };
+    try { localStorage.setItem(DETAILS_KEY, JSON.stringify(cur)); } catch {}
+    return cur;
+  }
+
+  function addEnquiryItem(item) {
+    const list = getEnquiry();
+    const existing = list.find(x => x.id === item.id && x.size === item.size);
+    if (existing) existing.qty += (item.qty || 10);
+    else list.push({ custom: '', ...item, qty: item.qty || 10 });
+    reviewOpen = false;
+    setEnquiry(list);
+  }
+
+  function openDrawer() {
+    const t = document.getElementById('toast');
+    if (t) t.classList.remove('show');
+    document.getElementById('drawer')?.classList.add('open');
+    document.getElementById('backdrop')?.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    syncEnquiryUI();
+  }
+
+  function closeDrawer() {
+    document.getElementById('drawer')?.classList.remove('open');
+    document.getElementById('backdrop')?.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  function syncEnquiryUI() {
+    const list = getEnquiry();
+    const badge = document.getElementById('enquiryBadge');
+    if (badge) {
+      badge.textContent = list.length;
+      badge.classList.toggle('active', list.length > 0);
+    }
+    const box = document.getElementById('drawerList');
+    if (!box) return;
+
+    const intro = `
+      <div class="enquiry-intro">
+        <h2>Your enquiry list.</h2>
+        <p>This is not a cart — nothing is paid online. Add quantities, sizes, and customization for each product, then request one quotation for all of them.</p>
+      </div>
+    `;
+
+    if (!list.length) {
+      box.innerHTML = intro + `
+        <div class="panel-card" style="text-align: center; padding: 3.5rem 2rem; border-style: dashed;">
+          <p style="color: var(--ink-muted); font-size: 1rem;">Your enquiry list is empty.</p>
+          <div style="margin-top: 1.5rem; display: flex; justify-content: center; gap: 0.75rem; flex-wrap: wrap;">
+            <a href="catalogue.html" class="btn btn-gold btn-sm">Browse Catalogue</a>
+            <a href="index.html#contact" class="btn btn-surface btn-sm" id="emptyCustomLink">Submit a Custom Requirement</a>
+          </div>
+        </div>
+      `;
+      return;
+    }
+
+    const details = getDetails();
+    let estSubtotal = 0;
+    let hasPriced = false;
+
+    const itemsHtml = list.map((item, i) => {
+      const prod = PRODUCTS.find(p => p.id === item.id);
+      const sizes = prod ? prod.sizes : [{ label: item.size, price: null }];
+      const activeSz = sizes.find(s => s.label === item.size) || sizes[0];
+      const catLabel = prod ? prod.category : 'Product';
+      if (activeSz && activeSz.price) {
+        estSubtotal += activeSz.price * item.qty;
+        hasPriced = true;
+      }
+      const priceNote = activeSz && activeSz.price
+        ? `${inr(activeSz.price)} / pc · Subtotal: ${inr(activeSz.price * item.qty)} + GST`
+        : 'Price on enquiry';
+
+      return `
+        <div class="drawer-item">
+          <img src="${item.image}" alt="${item.name}" />
+          <div class="drawer-item-meta">
+            <div class="drawer-item-top">
+              <div>
+                <span class="item-sub" style="color: var(--gold-deep); font-weight: 600;">${catLabel}</span>
+                <strong>${item.name}</strong>
+                <span class="item-sub">Model ${item.code} · <span class="tabular">${priceNote}</span></span>
+              </div>
+              <button type="button" class="btn btn-remove btn-sm" data-rm="${i}" aria-label="Remove ${item.name}">Remove</button>
+            </div>
+
+            <div class="item-fields-grid">
+              <div class="item-field">
+                <label for="enq-qty-${i}">Quantity</label>
+                <input id="enq-qty-${i}" type="number" min="1" max="10000" class="control tabular" data-item-qty="${i}" value="${item.qty}" />
+              </div>
+              <div class="item-field">
+                <label for="enq-size-${i}">Size</label>
+                <select id="enq-size-${i}" class="control" data-item-size="${i}">
+                  ${sizes.map(s => `<option value="${s.label.replace(/"/g, '&quot;')}" ${s.label === item.size ? 'selected' : ''}>${s.label}${s.price ? ' (' + inr(s.price) + ')' : ''}</option>`).join('')}
+                </select>
+              </div>
+              <div class="item-field">
+                <label for="enq-custom-${i}">Customization</label>
+                <input id="enq-custom-${i}" type="text" class="control" data-item-custom="${i}" value="${(item.custom || '').replace(/"/g, '&quot;')}" placeholder="Engraving text, logo, ribbon color..." />
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    const summaryLines = list.map(item => {
+      const cust = item.custom ? ` · ${item.custom}` : '';
+      return `<li><span>${item.name} (${item.code}) · ${item.size}${cust}</span><strong class="tabular" style="color: var(--ink);">Qty ${item.qty}</strong></li>`;
+    }).join('');
+
+    const estLine = hasPriced
+      ? `<div style="margin-top: 0.85rem; padding-top: 0.75rem; border-top: 1px dashed var(--border-strong); display: flex; justify-content: space-between; font-size: 0.92rem;"><span>Estimated subtotal (priced items, before GST)</span><strong class="tabular">${inr(estSubtotal)}</strong></div>`
+      : '';
+
+    const reviewCard = reviewOpen ? `
+      <div class="enquiry-review-box">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;">
+          <h3 style="color: #FFFFFF; font-size: 1.25rem;">Ready to send your enquiry</h3>
+          <span class="receipt-tag">${list.length} product${list.length === 1 ? '' : 's'}</span>
+        </div>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem; color: rgba(255,255,255,0.78);">
+          <strong>${details.name || ''}</strong> · ${details.phone || ''}${details.org ? ' · ' + details.org : ''}${details.date ? ' · Needed by ' + details.date : ''}
+        </p>
+        <div style="margin-top: 1.15rem; display: flex; flex-wrap: wrap; gap: 0.7rem;">
+          <button type="button" class="btn btn-wa btn-sm" id="confirmEnqWa">Send Enquiry via WhatsApp</button>
+          <button type="button" class="btn btn-gold btn-sm" id="confirmEnqEmail">Send Enquiry via Email</button>
+        </div>
+      </div>
+    ` : '';
+
+    box.innerHTML = intro + itemsHtml + `
+      <div class="enquiry-details-card">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.25rem;">
+          <h3>Your details</h3>
+          <div style="display: flex; gap: 0.5rem;">
+            <a href="catalogue.html" class="btn btn-surface btn-sm">+ Add More Products</a>
+            <button type="button" class="btn btn-remove btn-sm" id="clearAllEnqBtn">Clear List</button>
+          </div>
+        </div>
+
+        <div class="row-2">
+          <div class="field">
+            <label for="enqName">Name *</label>
+            <input id="enqName" type="text" class="control" data-detail="name" value="${(details.name || '').replace(/"/g, '&quot;')}" placeholder="Your full name" />
+          </div>
+          <div class="field">
+            <label for="enqPhone">Phone *</label>
+            <input id="enqPhone" type="tel" class="control" data-detail="phone" value="${(details.phone || '').replace(/"/g, '&quot;')}" placeholder="10-digit mobile / WhatsApp" />
+          </div>
+        </div>
+
+        <div class="row-2">
+          <div class="field">
+            <label for="enqEmail">Email</label>
+            <input id="enqEmail" type="email" class="control" data-detail="email" value="${(details.email || '').replace(/"/g, '&quot;')}" placeholder="name@organization.com" />
+          </div>
+          <div class="field">
+            <label for="enqOrg">Organization</label>
+            <input id="enqOrg" type="text" class="control" data-detail="org" value="${(details.org || '').replace(/"/g, '&quot;')}" placeholder="School, company, or institution" />
+          </div>
+        </div>
+
+        <div class="row-2">
+          <div class="field">
+            <label for="enqDate">Required date</label>
+            <input id="enqDate" type="date" class="control" data-detail="date" value="${(details.date || '').replace(/"/g, '&quot;')}" />
+          </div>
+          <div class="field">
+            <label for="enqNotes">Notes</label>
+            <input id="enqNotes" type="text" class="control" data-detail="notes" value="${(details.notes || '').replace(/"/g, '&quot;')}" placeholder="Event details, delivery location, or special requests" />
+          </div>
+        </div>
+
+        <div class="enquiry-summary-box">
+          <strong style="font-size: 0.95rem; color: var(--ink);">Summary</strong>
+          <ul class="enquiry-summary-list">${summaryLines}</ul>
+          ${estLine}
+        </div>
+
+        ${formError ? `<div class="enquiry-error" role="alert">${formError}</div>` : ''}
+
+        <div style="margin-top: 1.35rem; display: flex; flex-wrap: wrap; gap: 0.75rem;">
+          <button type="button" class="btn btn-gold" id="reviewEnqBtn">Review Enquiry</button>
+        </div>
+
+        ${reviewCard}
+      </div>
+    `;
+  }
+
+  function initSharedShell() {
+    /* Header scroll shadow */
+    window.addEventListener('scroll', () => {
+      document.getElementById('siteHeader')?.classList.toggle('scrolled', window.scrollY > 12);
+    }, { passive: true });
+
+    /* Mobile Menu */
+    const mBtn = document.getElementById('mobileToggle');
+    const mMenu = document.getElementById('mobileMenu');
+    if (mBtn && mMenu) {
+      mBtn.addEventListener('click', () => {
+        const open = mMenu.classList.toggle('open');
+        mBtn.setAttribute('aria-expanded', String(open));
+      });
+      mMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+        mMenu.classList.remove('open');
+        mBtn.setAttribute('aria-expanded', 'false');
+      }));
+    }
+
+    /* Drawer bindings */
+    document.getElementById('openDrawerBtn')?.addEventListener('click', openDrawer);
+    document.getElementById('closeDrawerBtn')?.addEventListener('click', closeDrawer);
+    document.getElementById('backdrop')?.addEventListener('click', closeDrawer);
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeDrawer(); });
+
+    function buildEnquiryMessage() {
+      const list = getEnquiry();
+      const d = getDetails();
+      const items = list.map((x, i) => `${i + 1}. ${x.name} (${x.code}) · Size: ${x.size} · Qty: ${x.qty}${x.custom ? ' · Custom: ' + x.custom : ''}`).join('\n');
+      return [
+        'Enquiry Request — Impact Advertising Agency',
+        d.name ? `Name: ${d.name}` : null,
+        d.phone ? `Phone: ${d.phone}` : null,
+        d.email ? `Email: ${d.email}` : null,
+        d.org ? `Organization: ${d.org}` : null,
+        d.date ? `Required Date: ${d.date}` : null,
+        d.notes ? `Notes: ${d.notes}` : null,
+        '',
+        'Products:',
+        items
+      ].filter(v => v !== null).join('\n');
+    }
+
+    const drawerListEl = document.getElementById('drawerList');
+    drawerListEl?.addEventListener('click', (e) => {
+      const list = getEnquiry();
+      if (e.target.closest('#emptyCustomLink')) { closeDrawer(); return; }
+      if (e.target.closest('#clearAllEnqBtn')) { reviewOpen = false; formError = ''; setEnquiry([]); return; }
+      const rm = e.target.closest('[data-rm]');
+      if (rm) { list.splice(Number(rm.dataset.rm), 1); reviewOpen = false; setEnquiry(list); return; }
+
+      if (e.target.closest('#reviewEnqBtn')) {
+        const d = getDetails();
+        if (!d.name || !d.name.trim()) { formError = 'Please enter your name.'; reviewOpen = false; syncEnquiryUI(); return; }
+        if (!d.phone || !d.phone.trim()) { formError = 'Please enter your phone number.'; reviewOpen = false; syncEnquiryUI(); return; }
+        formError = '';
+        reviewOpen = true;
+        syncEnquiryUI();
+        return;
+      }
+
+      if (e.target.closest('#confirmEnqWa')) {
+        wa(buildEnquiryMessage());
+        return;
+      }
+
+      if (e.target.closest('#confirmEnqEmail')) {
+        const d = getDetails();
+        window.location.href = `mailto:impactadagency2@gmail.com?subject=${encodeURIComponent(`Product Enquiry (${list.length} items) — ${d.name || 'Client'}`)}&body=${encodeURIComponent(buildEnquiryMessage())}`;
+      }
+    });
+
+    drawerListEl?.addEventListener('change', (e) => {
+      const list = getEnquiry();
+      const szSel = e.target.closest('[data-item-size]');
+      if (szSel) {
+        const i = Number(szSel.dataset.itemSize);
+        const newSize = szSel.value;
+        if (list[i] && list[i].size !== newSize) {
+          const dupIdx = list.findIndex((x, idx) => idx !== i && x.id === list[i].id && x.size === newSize);
+          if (dupIdx !== -1) { list[dupIdx].qty += list[i].qty; list.splice(i, 1); }
+          else { list[i].size = newSize; }
+          setEnquiry(list);
+        }
+        return;
+      }
+      const qtyInp = e.target.closest('[data-item-qty]');
+      if (qtyInp) {
+        const i = Number(qtyInp.dataset.itemQty);
+        if (list[i]) { list[i].qty = Math.max(1, parseInt(qtyInp.value, 10) || 1); setEnquiry(list); }
+      }
+    });
+
+    drawerListEl?.addEventListener('input', (e) => {
+      const custInp = e.target.closest('[data-item-custom]');
+      if (custInp) {
+        const list = getEnquiry();
+        const i = Number(custInp.dataset.itemCustom);
+        if (list[i]) {
+          list[i].custom = custInp.value;
+          try { localStorage.setItem(STORAGE_KEY, JSON.stringify(list)); } catch {}
+        }
+        return;
+      }
+      const detInp = e.target.closest('[data-detail]');
+      if (detInp) {
+        saveDetails({ [detInp.dataset.detail]: detInp.value });
+      }
+    });
+
+    document.getElementById('drawerWaBtn')?.addEventListener('click', () => {
+      const list = getEnquiry();
+      if (!list.length) { wa('Hello Impact Advertising Agency, I would like to request a quotation.'); return; }
+      wa(buildEnquiryMessage());
+    });
+
+    document.getElementById('drawerCopyBtn')?.addEventListener('click', () => {
+      const list = getEnquiry();
+      const qNotes = document.getElementById('qNotes');
+      if (qNotes && list.length) {
+        qNotes.value = list.map(x => `${x.qty} × ${x.name} (${x.code}, ${x.size})`).join('; ');
+        closeDrawer();
+        document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+      } else {
+        closeDrawer();
+        window.location.href = 'index.html#contact';
+      }
+    });
+
+    syncEnquiryUI();
+  }
+
+  return {
+    PRODUCTS,
+    PUBLICATIONS,
+    WA_ICON_SVG,
+    inr,
+    wa,
+    toast,
+    getEnquiry,
+    isInEnquiry,
+    addEnquiryItem,
+    removeEnquiryItem,
+    onEnquiryChange,
+    openDrawer,
+    closeDrawer,
+    initSharedShell
+  };
+})();
+
+  </script>
+  <script>
+    (function () {
+      const { PRODUCTS, WA_ICON_SVG, inr, wa, toast, isInEnquiry, addEnquiryItem, removeEnquiryItem, onEnquiryChange, openDrawer, initSharedShell } = window.IMPACT;
+      initSharedShell();
+
+      const featured = PRODUCTS.slice(0, 4);
+      const selectedSizes = {};
+      featured.forEach(p => { selectedSizes[p.id] = 0; });
+
+      function renderFeatured() {
+        document.getElementById('featuredGrid').innerHTML = featured.map(p => {
+          const idx = selectedSizes[p.id] || 0;
+          const sz = p.sizes[idx];
+          const priceHtml = sz.price ? `<strong class="tabular">${inr(sz.price)}</strong> / pc + GST` : `<strong>Price on enquiry</strong>`;
+          return `
+            <article class="product-card">
+              <div class="product-stage">
+                <span class="sku-pill">${p.code}</span>
+                <img src="${p.image}" alt="${p.name}" loading="lazy" />
+              </div>
+              <div class="product-info">
+                <span class="product-type">${p.category}</span>
+                <h3 class="product-name">${p.name}</h3>
+                <div class="size-row">
+                  ${p.sizes.map((s, i) => `<button type="button" class="size-chip ${i === idx ? 'active' : ''}" data-pid="${p.id}" data-sidx="${i}">${s.label}</button>`).join('')}
+                </div>
+                <div class="price-line">${priceHtml}</div>
+                <div class="card-actions">
+                  ${isInEnquiry(p.id, sz.label) ? `
+                    <button type="button" class="btn btn-gold btn-sm" style="flex: 1;" data-goto-enquiry="1">Go to Enquiry</button>
+                    <button type="button" class="btn btn-remove btn-sm" data-remove-enquiry="${p.id}">Remove</button>
+                  ` : `
+                    <button type="button" class="btn btn-dark btn-sm" data-add="${p.id}">+ Add to Enquiry</button>
+                    <button type="button" class="btn btn-wa btn-icon" data-wa="${p.id}" aria-label="WhatsApp about ${p.name}">${WA_ICON_SVG}</button>
+                  `}
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+
+      document.getElementById('featuredGrid').addEventListener('click', (e) => {
+        const sBtn = e.target.closest('[data-pid]');
+        if (sBtn) { selectedSizes[sBtn.dataset.pid] = Number(sBtn.dataset.sidx); onEnquiryChange(renderFeatured);
+      renderFeatured(); return; }
+        if (e.target.closest('[data-goto-enquiry]')) { openDrawer(); return; }
+        const rmBtn = e.target.closest('[data-remove-enquiry]');
+        if (rmBtn) {
+          const p = featured.find(x => x.id === rmBtn.dataset.removeEnquiry);
+          const sz = p.sizes[selectedSizes[p.id] || 0];
+          removeEnquiryItem(p.id, sz.label);
+          toast(`Removed ${p.name} (${sz.label}) from enquiry`);
+          return;
+        }
+        const addBtn = e.target.closest('[data-add]');
+        if (addBtn) {
+          const p = featured.find(x => x.id === addBtn.dataset.add);
+          const sz = p.sizes[selectedSizes[p.id] || 0];
+          addEnquiryItem({ id: p.id, code: p.code, name: p.name, size: sz.label, qty: 10, image: p.image });
+          toast(`Added ${p.name} (${sz.label}) to enquiry`);
+          return;
+        }
+        const waBtn = e.target.closest('[data-wa]');
+        if (waBtn) {
+          const p = featured.find(x => x.id === waBtn.dataset.wa);
+          const sz = p.sizes[selectedSizes[p.id] || 0];
+          wa(`Hello Impact Advertising Agency, I would like a quote for ${p.name} (${p.code}, Size: ${sz.label}).`);
+        }
+      });
+
+      document.getElementById('heroWaBtn').addEventListener('click', () => wa('Hello Impact Advertising Agency, I would like to enquire about trophies, mementos, or corporate gifts.'));
+      document.getElementById('mediaWaBtn').addEventListener('click', () => wa('Hello Impact Advertising Agency, I would like a rate quote for newspaper advertising.'));
+
+      document.getElementById('quoteForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const msg = [
+          'Quotation Request — Impact Advertising Agency',
+          `Name: ${document.getElementById('qName').value.trim()}`,
+          `Phone: ${document.getElementById('qPhone').value.trim()}`,
+          document.getElementById('qOrg').value.trim() ? `Organization: ${document.getElementById('qOrg').value.trim()}` : null,
+          `Category: ${document.getElementById('qCat').value}`,
+          `Quantity: ${document.getElementById('qQty').value}`,
+          document.getElementById('qDate').value ? `Required Date: ${document.getElementById('qDate').value}` : null,
+          document.getElementById('qNotes').value.trim() ? `Notes: ${document.getElementById('qNotes').value.trim()}` : null
+        ].filter(Boolean).join('\n');
+        wa(msg);
+        toast('Opening WhatsApp with your quote request');
+      });
+
+      document.getElementById('emailBtn').addEventListener('click', () => {
+        const name = document.getElementById('qName').value.trim() || 'Client';
+        const cat = document.getElementById('qCat').value;
+        const qty = document.getElementById('qQty').value;
+        const notes = document.getElementById('qNotes').value.trim();
+        window.location.href = `mailto:impactadagency2@gmail.com?subject=${encodeURIComponent(`Quote Request: ${cat} (${qty} pcs) — ${name}`)}&body=${encodeURIComponent(`Hello Impact Advertising Agency,\n\nName: ${name}\nPhone: ${document.getElementById('qPhone').value}\nCategory: ${cat}\nQuantity: ${qty}\nNotes: ${notes}`)}`;
+      });
+
+      const lb = document.getElementById('lightbox');
+      document.getElementById('workGrid').addEventListener('click', (e) => {
+        const tile = e.target.closest('.work-tile');
+        if (!tile) return;
+        document.getElementById('lbImg').src = tile.dataset.img;
+        document.getElementById('lbImg').alt = tile.dataset.cap;
+        document.getElementById('lbCap').textContent = tile.dataset.cap;
+        lb.classList.add('open');
+      });
+      document.getElementById('lbClose').addEventListener('click', () => lb.classList.remove('open'));
+      lb.addEventListener('click', (e) => { if (e.target === lb) lb.classList.remove('open'); });
+
+      onEnquiryChange(renderFeatured);
+      renderFeatured();
+    })();
+  </script>
+</body>
+</html>
